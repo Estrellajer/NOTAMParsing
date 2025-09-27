@@ -9,6 +9,15 @@ from typing import Dict, Any, List
 project_root = Path(__file__).parent
 sys.path.insert(0, str(project_root))
 
+# === POML MODIFICATION ===
+# Import poml if available
+try:
+    import poml
+    POML_AVAILABLE = True
+except ImportError:
+    POML_AVAILABLE = False
+    print("⚠️  Warning: 'poml' module not found. POML mode will be disabled.")
+
 # Import project modules
 from src.api_manager import create_api_manager
 from src.utils import get_logger, print_evaluation_report
@@ -36,14 +45,22 @@ class DataProcessor:
         self.self_consistency_enabled = config.get('self_consistency', {}).get('enabled', False)
         self.consistency_rounds = config.get('self_consistency', {}).get('rounds', 3)
         self.consistency_strategy = config.get('self_consistency', {}).get('strategy', 'majority_vote')
+        
+        # === POML MODIFICATION ===
+        self.use_poml = config.get('use_poml', False)
+        self.poml_file = config.get('poml_file', None)
+        
         logger.info("Data processor initialization complete")
         if self.self_consistency_enabled:
             logger.info(f"Self-consistency enabled: {self.consistency_rounds} rounds, strategy: {self.consistency_strategy}")
+        # === POML MODIFICATION ===
+        if self.use_poml:
+            logger.info(f"POML mode enabled, using file: {self.poml_file}")
     
     def process_json_file(self, 
                          input_file: str, 
                          output_file: str, 
-                         prompt: str,
+                         prompt: str = None,  # ← 改为可选
                          progress_callback=None, 
                          batch_size: int = 50) -> Dict[str, Any]:
         """Process complete flow for JSON file"""
@@ -66,10 +83,16 @@ class DataProcessor:
             
             logger.info(f"Processing batch {batch_start//batch_size + 1}: records {batch_start+1}-{batch_end}/{len(records)}")
             
-            # Process current batch
-            batch_processed, batch_success = self._process_batch(
-                batch_records, prompt, batch_start, len(records), progress_callback
-            )
+            # === POML MODIFICATION ===
+            if self.use_poml:
+                batch_processed, batch_success = self._process_batch_poml(
+                    batch_records, batch_start, len(records), progress_callback
+                )
+            else:
+                batch_processed, batch_success = self._process_batch(
+                    batch_records, prompt, batch_start, len(records), progress_callback
+                )
+            # === END MODIFICATION ===
             
             processed_records.extend(batch_processed)
             total_success_count += batch_success
@@ -119,29 +142,29 @@ class DataProcessor:
         else:
             return [data]
     
-    def _process_batch(self, batch_records: List[Dict], prompt: str, 
-                      batch_start: int, total_records: int, progress_callback) -> tuple[List[Dict], int]:
-        """Process a single batch"""
-        # Prepare API requests
+    # === POML MODIFICATION ===
+    def _process_batch_poml(self, batch_records: List[Dict], 
+                           batch_start: int, total_records: int, progress_callback) -> tuple[List[Dict], int]:
+        """Process a single batch in POML mode"""
         batch_requests = []
         batch_indices = []
         
         for i, item in enumerate(batch_records):
             if 'raw_text' in item:
                 if self.self_consistency_enabled:
-                    # Self-consistency: Create multiple requests for each input
                     for round_idx in range(self.consistency_rounds):
                         batch_requests.append({
-                            'prompt': prompt,
+                        'mode': 'poml',
+                            'poml_file': self.poml_file,
                             'input_text': item['raw_text'],
                             'max_retries': 3,
                             'original_index': i,
                             'round': round_idx
                         })
                 else:
-                    # Normal mode: Single request
                     batch_requests.append({
-                        'prompt': prompt,
+                        'mode': 'poml',
+                        'poml_file': self.poml_file,
                         'input_text': item['raw_text'],
                         'max_retries': 3,
                         'original_index': i,
@@ -149,10 +172,8 @@ class DataProcessor:
                     })
                 batch_indices.append(i)
         
-        # Batch API call
         def batch_progress_wrapper(completed, total):
             if self.self_consistency_enabled:
-                # Adjust progress calculation for multiple rounds
                 overall_completed = batch_start + (completed // self.consistency_rounds)
             else:
                 overall_completed = batch_start + completed
@@ -161,7 +182,6 @@ class DataProcessor:
         
         api_results = self.api_manager.batch_call(batch_requests, progress_callback=batch_progress_wrapper) if batch_requests else []
         
-        # Process results
         processed_records = []
         success_count = 0
         
@@ -170,7 +190,6 @@ class DataProcessor:
             
             if i in batch_indices:
                 if self.self_consistency_enabled:
-                    # Self-consistency: Collect multiple round results and select the best
                     round_results = []
                     for round_idx in range(self.consistency_rounds):
                         result_idx = i * self.consistency_rounds + round_idx
@@ -199,7 +218,104 @@ class DataProcessor:
                             'consistency_info': {'rounds': len(round_results)}
                         }
                 else:
-                    # Normal mode: Single result
+                    if i < len(api_results):
+                        api_result = api_results[i]
+                        if api_result['result'].get('success'):
+                            parsed_fields = api_result['result']['data']
+                            if parsed_fields is not None:
+                                result_record['parse_fields'] = parsed_fields
+                                success_count += 1
+                            else:
+                                result_record['parse_fields'] = {
+                                    'error': 'API returned empty data',
+                                    'raw_response': api_result['result'].get('raw_response')
+                                }
+                        else:
+                            result_record['parse_fields'] = {'error': api_result['result'].get('error')}
+            else:
+                result_record['parse_fields'] = {'error': 'Missing raw_text field'}
+            
+            processed_records.append(result_record)
+        
+        return processed_records, success_count
+    # === END POML MODIFICATION ===
+    
+    def _process_batch(self, batch_records: List[Dict], prompt: str, 
+                      batch_start: int, total_records: int, progress_callback) -> tuple[List[Dict], int]:
+        """Process a single batch (Traditional mode)"""
+        # Prepare API requests
+        batch_requests = []
+        batch_indices = []
+        
+        for i, item in enumerate(batch_records):
+            if 'raw_text' in item:
+                if self.self_consistency_enabled:
+                    for round_idx in range(self.consistency_rounds):
+                        batch_requests.append({
+                            'prompt': prompt,
+                            'input_text': item['raw_text'],
+                            'max_retries': 3,
+                            'original_index': i,
+                            'round': round_idx
+                        })
+                else:
+                    batch_requests.append({
+                        'prompt': prompt,
+                        'input_text': item['raw_text'],
+                        'max_retries': 3,
+                        'original_index': i,
+                        'round': 0
+                    })
+                batch_indices.append(i)
+        
+        # Batch API call
+        def batch_progress_wrapper(completed, total):
+            if self.self_consistency_enabled:
+                overall_completed = batch_start + (completed // self.consistency_rounds)
+            else:
+                overall_completed = batch_start + completed
+            if progress_callback:
+                progress_callback(overall_completed, total_records)
+        
+        api_results = self.api_manager.batch_call(batch_requests, progress_callback=batch_progress_wrapper) if batch_requests else []
+        
+        # Process results
+        processed_records = []
+        success_count = 0
+        
+        for i, original in enumerate(batch_records):
+            result_record = original.copy()
+            
+            if i in batch_indices:
+                if self.self_consistency_enabled:
+                    round_results = []
+                    for round_idx in range(self.consistency_rounds):
+                        result_idx = i * self.consistency_rounds + round_idx
+                        if result_idx < len(api_results):
+                            round_results.append(api_results[result_idx])
+                    
+                    best_result = self._apply_consistency_strategy(round_results)
+                    if best_result and best_result['result'].get('success'):
+                        parsed_fields = best_result['result']['data']
+                        if parsed_fields is not None:
+                            result_record['parse_fields'] = parsed_fields
+                            result_record['consistency_info'] = {
+                                'rounds': len(round_results),
+                                'strategy': self.consistency_strategy,
+                                'all_results': [r['result'] for r in round_results]
+                            }
+                            success_count += 1
+                        else:
+                            result_record['parse_fields'] = {
+                                'error': 'Self-consistency returned empty data',
+                                'consistency_info': {'rounds': len(round_results)}
+                            }
+                    else:
+                        result_record['parse_fields'] = {
+                            'error': 'Self-consistency failed',
+                            'consistency_info': {'rounds': len(round_results)}
+                        }
+                else:
                     if i < len(api_results):
                         api_result = api_results[i]
                         if api_result['result'].get('success'):
@@ -223,7 +339,6 @@ class DataProcessor:
     
     def _parse_api_response(self, raw_response):
         """Parse API response - Simplified version"""
-        # api_manager already handled JSON parsing, just return data
         return raw_response if raw_response is not None else None
     
     def _save_progress(self, output_file: str, processed_records: List[Dict], success_count: int, total_records: int):
@@ -255,11 +370,9 @@ class DataProcessor:
         if not round_results:
             return None
         
-        # Filter successful results
         successful_results = [r for r in round_results if r['result'].get('success')]
         
         if not successful_results:
-            # If no successful results, return the first result
             return round_results[0] if round_results else None
         
         if self.consistency_strategy == 'majority_vote':
@@ -277,7 +390,6 @@ class DataProcessor:
         if len(results) == 1:
             return results[0]
         
-        # Count similarity for each result
         result_scores = {}
         
         for i, result_a in enumerate(results):
@@ -291,7 +403,6 @@ class DataProcessor:
             
             result_scores[i] = score
         
-        # Choose highest scoring result
         best_index = max(result_scores, key=result_scores.get)
         return results[best_index]
     
@@ -302,7 +413,6 @@ class DataProcessor:
             if not isinstance(data, dict):
                 return 0
             
-            # Calculate number and quality of non-empty fields
             non_empty_fields = sum(1 for v in data.values() if v and str(v).strip())
             total_chars = sum(len(str(v)) for v in data.values() if v)
             
@@ -327,13 +437,12 @@ class DataProcessor:
             if val_a == val_b:
                 similarity_score += 1
             elif val_a and val_b:
-                # Simple string similarity (could use more complex algorithm)
                 similarity_score += len(set(val_a.split()) & set(val_b.split())) / max(len(val_a.split()), len(val_b.split()))
         
         return similarity_score / len(common_keys)
 
 # Convenience functions
-def process_json_with_prompt(input_file: str, output_file: str, prompt: str, config: Dict[str, Any], 
+def process_json_with_prompt(input_file: str, output_file: str, prompt: str = None, config: Dict[str, Any] = None,
                            progress_callback=None, batch_size: int = 50):
     """Convenience function to process JSON file"""
     processor = DataProcessor(config)
@@ -345,7 +454,12 @@ def main():
     # Basic arguments
     parser.add_argument('input_file', nargs='?', help='Input JSON file path')
     parser.add_argument('output_file', nargs='?', help='Output JSON file path')
-    parser.add_argument('--prompt', help='Prompt content')
+    parser.add_argument('--prompt', help='Prompt content (required in traditional mode)')
+    
+    # === POML MODIFICATION ===
+    parser.add_argument('--use-poml', action='store_true', help='Use POML format instead of prompt')
+    parser.add_argument('--poml-file', help='Path to POML file (required if --use-poml is set)')
+    # === END MODIFICATION ===
     
     # API configuration
     parser.add_argument('--provider', default='qwen', help='API provider (default: qwen)')
@@ -372,75 +486,91 @@ def main():
         return
     
     # Validate required parameters (only in non-evaluation mode)
-    if not args.input_file or not args.output_file or not args.prompt:
-        parser.error("In processing mode, input_file, output_file and --prompt are required parameters")
+    if not args.input_file or not args.output_file:
+        parser.error("In processing mode, input_file and output_file are required parameters")
     
-    # Process prompt: if it's a predefined prompt name, get the actual content
-    prompt_map = {
-        'LIGHT_PROMPT': LIGHT_PROMPT_ICL,
-        'LIGHT_PROMPT_A': LIGHT_PROMPT_ICL_A,
-        'LIGHT_PROMPT_Vanilla': LIGHT_PROMPT_Vanilla,
-        'LIGHT_PROMPT_A_Vanilla': LIGHT_PROMPT_A_Vanilla,
-        'LIGHT_PROMPT_A_COT': LIGHT_PROMPT_A_COT,
-        'RUNWAY_PROMPT_ICL': RUNWAY_PROMPT_ICL,
-        'RUNWAY_PROMPT_Vanilla': RUNWAY_PROMPT_Vanilla,
-        'RUNWAY_PROMPT_COT': RUNWAY_PROMPT_COT,
-        'TAXIWAY_PROMPT_Vanilla': TAXIWAY_PROMPT_Vanilla,
-        'TAXIWAY_PROMPT_COT': TAXIWAY_PROMPT_COT,
-        'TAXIWAY_PROMPT_ICL': TAXIWAY_PROMPT_ICL,
-        'AIRPORT_PROMPT_ICL': AIRPORT_PROMPT_ICL,
-        'AIRPORT_PROMPT_Vanilla': AIRPORT_PROMPT_Vanilla,
-        'AIRPORT_PROMPT_COT': AIRPORT_PROMPT_COT,
-        'PROCEDURE_PROMPT_Vanilla': PROCEDURE_PROMPT_Vanilla,
-        'PROCEDURE_PROMPT_COT': PROCEDURE_PROMPT_COT,
-        'PROCEDURE_PROMPT_ICL': PROCEDURE_PROMPT_ICL,
-        'NAVIGATION_PROMPT_ICL': NAVIGATION_PROMPT_ICL,
-        'NAVIGATION_PROMPT_Vanilla': NAVIGATION_PROMPT_Vanilla,
-        'NAVIGATION_PROMPT_COT': NAVIGATION_PROMPT_COT,
-        'STAND_PROMPT_Vanilla': STAND_PROMPT_Vanilla,
-        'STAND_PROMPT_COT': STAND_PROMPT_COT,
-        'STAND_PROMPT_ICL': STAND_PROMPT_ICL,
-        'AIRWAY_PROMPT_Vanilla': AIRWAY_PROMPT_Vanilla,
-        'AIRWAY_PROMPT_COT': AIRWAY_PROMPT_COT,
-        'AIRWAY_PROMPT_ICL': AIRWAY_PROMPT_ICL,
-        'STANDARD_PROMPT_Vanilla': STANDARD_PROMPT_Vanilla,
-        'STANDARD_PROMPT_COT': STANDARD_PROMPT_COT,
-        'STANDARD_PROMPT_ICL': STANDARD_PROMPT_ICL,
-        'AREA_PROMPT_Vanilla': AREA_PROMPT_Vanilla,
-        'AREA_PROMPT_COT': AREA_PROMPT_COT,
-        'AREA_PROMPT_ICL': AREA_PROMPT_ICL,
-        'RVR_PROMPT_Vanilla': RVR_PROMPT_Vanilla,
-        'RVR_PROMPT_COT': RVR_PROMPT_COT,
-        'RVR_PROMPT_ICL': RVR_PROMPT_ICL
-    }
-    
-    # Get actual prompt content
-    if args.prompt in prompt_map:
-        actual_prompt = prompt_map[args.prompt]
-        print(f"Using predefined prompt: {args.prompt}")
+    # === POML MODIFICATION ===
+    if args.use_poml:
+        if not args.poml_file:
+            parser.error("--poml-file is required when --use-poml is set")
+        if not os.path.exists(args.poml_file):
+            parser.error(f"POML file not found: {args.poml_file}")
+        if POML_AVAILABLE:
+            poml.set_trace(trace_dir="pomlruns")  # 启用追踪
+            print(f"POML mode enabled with file: {args.poml_file}")
+        else:
+            parser.error("POML module not installed. Please install 'poml' package.")
+        actual_prompt = None  # POML模式下不需要prompt
     else:
-        actual_prompt = args.prompt
-        print(f"Using custom prompt")
-    
-    # Ensure prompt contains json keyword (if using json format output)
-    if 'json' not in actual_prompt.lower():
-        actual_prompt = f"{actual_prompt}\n\nPlease respond in JSON format."
-        print("Automatically added JSON format requirement to prompt")
+        if not args.prompt:
+            parser.error("In traditional mode, --prompt is required")
+        
+        # Process prompt: if it's a predefined prompt name, get the actual content
+        prompt_map = {
+            'LIGHT_PROMPT': LIGHT_PROMPT_ICL,
+            'LIGHT_PROMPT_A': LIGHT_PROMPT_ICL_A,
+            'LIGHT_PROMPT_Vanilla': LIGHT_PROMPT_Vanilla,
+            'LIGHT_PROMPT_A_Vanilla': LIGHT_PROMPT_A_Vanilla,
+            'LIGHT_PROMPT_A_COT': LIGHT_PROMPT_A_COT,
+            'RUNWAY_PROMPT_ICL': RUNWAY_PROMPT_ICL,
+            'RUNWAY_PROMPT_Vanilla': RUNWAY_PROMPT_Vanilla,
+            'RUNWAY_PROMPT_COT': RUNWAY_PROMPT_COT,
+            'TAXIWAY_PROMPT_Vanilla': TAXIWAY_PROMPT_Vanilla,
+            'TAXIWAY_PROMPT_COT': TAXIWAY_PROMPT_COT,
+            'TAXIWAY_PROMPT_ICL': TAXIWAY_PROMPT_ICL,
+            'AIRPORT_PROMPT_ICL': AIRPORT_PROMPT_ICL,
+            'AIRPORT_PROMPT_Vanilla': AIRPORT_PROMPT_Vanilla,
+            'AIRPORT_PROMPT_COT': AIRPORT_PROMPT_COT,
+            'PROCEDURE_PROMPT_Vanilla': PROCEDURE_PROMPT_Vanilla,
+            'PROCEDURE_PROMPT_COT': PROCEDURE_PROMPT_COT,
+            'PROCEDURE_PROMPT_ICL': PROCEDURE_PROMPT_ICL,
+            'NAVIGATION_PROMPT_ICL': NAVIGATION_PROMPT_ICL,
+            'NAVIGATION_PROMPT_Vanilla': NAVIGATION_PROMPT_Vanilla,
+            'NAVIGATION_PROMPT_COT': NAVIGATION_PROMPT_COT,
+            'STAND_PROMPT_Vanilla': STAND_PROMPT_Vanilla,
+            'STAND_PROMPT_COT': STAND_PROMPT_COT,
+            'STAND_PROMPT_ICL': STAND_PROMPT_ICL,
+            'AIRWAY_PROMPT_Vanilla': AIRWAY_PROMPT_Vanilla,
+            'AIRWAY_PROMPT_COT': AIRWAY_PROMPT_COT,
+            'AIRWAY_PROMPT_ICL': AIRWAY_PROMPT_ICL,
+            'STANDARD_PROMPT_Vanilla': STANDARD_PROMPT_Vanilla,
+            'STANDARD_PROMPT_COT': STANDARD_PROMPT_COT,
+            'STANDARD_PROMPT_ICL': STANDARD_PROMPT_ICL,
+            'AREA_PROMPT_Vanilla': AREA_PROMPT_Vanilla,
+            'AREA_PROMPT_COT': AREA_PROMPT_COT,
+            'AREA_PROMPT_ICL': AREA_PROMPT_ICL,
+            'RVR_PROMPT_Vanilla': RVR_PROMPT_Vanilla,
+            'RVR_PROMPT_COT': RVR_PROMPT_COT,
+            'RVR_PROMPT_ICL': RVR_PROMPT_ICL
+        }
+        
+        # Get actual prompt content
+        if args.prompt in prompt_map:
+            actual_prompt = prompt_map[args.prompt]
+            print(f"Using predefined prompt: {args.prompt}")
+        else:
+            actual_prompt = args.prompt
+            print(f"Using custom prompt")
+        
+        # Ensure prompt contains json keyword (if using json format output)
+        if 'json' not in actual_prompt.lower():
+            actual_prompt = f"{actual_prompt}\n\nPlease respond in JSON format."
+            print("Automatically added JSON format requirement to prompt")
+    # === END MODIFICATION ===
     
     # Build API configuration based on provider
     api_config = {
         'api_key': args.api_key,
         'base_url': args.base_url,
         'model': args.model,
-        'temperature': args.temperature,  # Add temperature parameter
+        'temperature': args.temperature,
         'response_format': {"type": "json_object"},
     }
     
-    # Only add enable_thinking parameter for qwen provider
     if args.provider == 'qwen':
+        # 千问API的enable_thinking参数需要通过extra_body传递
         api_config['extra_body'] = {'enable_thinking': False}
     
-    # Display configuration information
     print(f"API configuration: Provider={args.provider}, Model={args.model}, Temperature={args.temperature}")
     
     config = {
@@ -453,21 +583,24 @@ def main():
             'enabled': args.self_consistency,
             'rounds': args.consistency_rounds,
             'strategy': args.consistency_strategy
-        }
+        },
+        # === POML MODIFICATION ===
+        'use_poml': args.use_poml,
+        'poml_file': args.poml_file if args.use_poml else None
+        # === END MODIFICATION ===
     }
     
     # Process file
     result = process_json_with_prompt(
         args.input_file,
         args.output_file,
-        actual_prompt,
+        actual_prompt,  # 可能为 None
         config,
         batch_size=100
     )
     
     print(f"Processing complete: {result['success_rate']:.2%} success rate")
     
-    # Display evaluation report
     if args.evaluate:
         print_evaluation_report(args.output_file)
 

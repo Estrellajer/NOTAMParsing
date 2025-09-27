@@ -6,13 +6,8 @@ Official Repository for Our Paper
 
 ```
 ├── config/                 # Configuration files
-│   ├── prompts.py         # Prompt definitions
+│   ├── prompts.py         # Traditional prompt definitions
 │   └── settings.py        # System settings
-├── data/
-│   └── output/            # Processing results output directory
-│       ├── airport.json
-│       ├── airway.json
-│       └── ...
 ├── src/                   # Source code
 │   ├── agents.py         # Intelligent agents
 │   ├── api_manager.py    # API manager
@@ -122,12 +117,41 @@ uv run main.py data/output/navigation.json data/output/navigation_processed.json
   --evaluate
 ```
 
+#### 6. POML Mode Processing
+```bash
+uv run main.py data/output/airport.json data/output/airport_poml_processed.json \
+  --use-poml \
+  --poml-file config/Airport.poml \
+  --provider qwen \
+  --api-key sk-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx \
+  --model qwen3-8b \
+  --evaluate
+```
+
+#### 7. POML Mode with Self-consistency
+```bash
+uv run main.py data/output/runway.json data/output/runway_poml_processed.json \
+  --use-poml \
+  --poml-file config/Airport.poml \
+  --provider deepseek \
+  --api-key sk-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx \
+  --model deepseek-chat \
+  --self-consistency \
+  --consistency-rounds 3 \
+  --consistency-strategy majority_vote \
+  --evaluate
+```
+
 ### Command Line Arguments
 
 #### Required Parameters
 - `input_file`: Input JSON file path
 - `output_file`: Output JSON file path
-- `--prompt`: Prompt content or predefined prompt name
+- `--prompt`: Prompt content or predefined prompt name (required in traditional mode)
+
+#### POML Mode Parameters
+- `--use-poml`: Enable POML (Prompt Optimization Markup Language) mode
+- `--poml-file`: Path to POML file (required when --use-poml is set)
 
 #### API Configuration Parameters
 - `--provider`: API provider (qwen/deepseek/dmxapi/openai)
@@ -169,6 +193,7 @@ The system provides various predefined prompts covering different data types and
 - `*_Vanilla`: Basic prompts
 - `*_ICL`: In-context learning with examples
 - `*_COT`: Chain-of-thought reasoning
+- `*_POML`: POML (Prompt Optimization Markup Language) mode
 
 ## Post-processing(SRCV)
 
