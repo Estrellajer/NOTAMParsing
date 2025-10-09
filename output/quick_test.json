@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "source_file": "跑道.xlsx",
+    "category": "runway",
+    "total_records": 1047,
+    "processed_at": "2025-07-10T13:31:32.154488",
+    "sampled": true,
+    "sample_size": 2
+  },
+  "records": [
+    {
+      "id": "LFRR_C0730/24",
+      "category": "runway",
+      "raw_text": "UNPAVED RWY 13L/31R CLSD.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LFRK",
+        "runway": "31R",
+        "affect_region": "TAKEOFFS,LANDINGS",
+        "flight_type": "国际,国内,地区",
+        "rest_type": "ltd"
+      }
+    },
+    {
+      "id": "LGGG_B0330/24",
+      "category": "runway",
+      "raw_text": "RWY 34R/16L CLOSED DUE TO WIP.\nWEST PARALLEL TWY 34L/16R IS ASSIGNED AS RWY 34L/16R WITH THE\nFOLLOWING CHARACTERISTICS:\n1.RWY DESIGNATION: 34L/16R\n2.RWY DIMENSIONS: 3322M X 22.5M\nSURFACE ASPHALT AND CONCRETE AS FOLLOWS:\nRWY 16R: THE FIRST 150M CONCRETE, 2752 ASPHALT, LAST 420 CONCRETE.\nRWY 34L: THE FIRST 420M CONCRETE, 2752 ASPHALT, LAST 150M CONCRETE.\n3.PCN 42/R/B/W/T.\n4.RWY SLOPE: 0.2 PER CENT.\n5.RWY MARKINGS: PROVIDED.\n6.RWY 34L/16R  APPROACH LIGHTING NOT PROVIDED.\n7.THR RWY 34L/16R NOT PROVIDED.\n8.PAPI RWY 34L/16R NOT PROVIDED.\n9.RWY 34L/16R EDGE, END LIGHTING NOT PROVIDED.\n10.RWY 34L/16R EDGE, END LIGHTING NOT PROVIDED.\n11.DECLARED DISTANCES RWY 34L TORA-TODA-ASDA-LDA:3115M.\n12.DECLARED DISTANCES RWY 16R TORA:3115M TODA:3322M ASDA:3133M.\nLDA:3115M.\n13.THRESHOLD RWY 34L:375441N 0211768E.\n14.THRESHOLD RWY 16R:375602N 0211712E.\n15.THRESHOLD ELEVATION RWY 34L: 16.76M.\n16.THRESHOLD ELEVATION RWY 16R: 9.45M.\n17.ARRESTING GEAR (HOOK) RWY 34L LOCATED 459M FROM THRESHOLD.\n18.ARRESTING GEAR (HOOK) RWY 16R LOCATED 490M FROM THRESHOLD.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LGAD",
+        "runway": "34L",
+        "affect_region": "TAKEOFFS,LANDINGS",
+        "flight_type": "国际,国内,地区",
+        "rest_type": "tips"
+      }
+    }
+  ]
+}

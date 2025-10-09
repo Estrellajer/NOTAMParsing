@@ -1,0 +1,56 @@
+{
+    "metadata": {
+      "created_at": "2025-07-20T14:37:52.411611",
+      "source_file": "灯.xls",
+      "category": "light",
+      "total_records": 3,
+      "preprocessing_enabled": true
+    },
+    "records": [
+        {
+            "id": "VOMF_A0078/24",
+            "category": "light",
+            "raw_text": "A) VOHS E)RWY 09R TDZ LGT NOT AVBL\r\nREF AIP SUP 180/2023\n)\nNNNN",
+            "manual_fields": {
+              "airport": "VOHS",
+              "runway": "09R",
+              "lightcategory": "RTZL",
+              "ilscategory": null,
+              "unavailable/downgrade": "unavailable",
+              "als": null,
+              "distance": null,
+              "percentage": null
+            }
+          },
+          {
+            "id": "ZPKM_K0173/24",
+            "category": "light",
+            "raw_text": "A) ZPTC E)RWY18 一类精密进近灯光系统不\r\n提供使用, 因校飞.\r\n \n)\nNNNN",
+            "manual_fields": {
+              "airport": "ZPTC",
+              "runway": "18",
+              "lightcategory": "ALS",
+              "ilscategory": "CAT I",
+              "unavailable/downgrade": "unavailable",
+              "als": null,
+              "distance": null,
+              "percentage": null
+            }
+          },
+          {
+            "id": "OKAC_A0035/24",
+            "category": "light",
+            "raw_text": "A) OKKK E)THE AGL , APPROACH LIGHT AND SEQUENCE FLASHLIGHT FOR THE NEW UNSERVICEABLE  RWY ARE ON TEST  DO NOT USE . \r\nALL PILOTS REQUIRED TO TAKE CAUTION .\n)\nNNNN",
+            "manual_fields": {
+              "airport": "OKKK",
+              "runway": null,
+              "lightcategory": "ALS",
+              "ilscategory": null,
+              "unavailable/downgrade": "unavailable",
+              "als": null,
+              "distance": null,
+              "percentage": null
+            }
+          }
+        ]
+    }

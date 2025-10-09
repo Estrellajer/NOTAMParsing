@@ -1,0 +1,4881 @@
+{
+  "metadata": {
+    "created_at": "2025-07-27T22:16:08.405553",
+    "source_file": "导航台.xls",
+    "category": "navigation",
+    "total_records": 442,
+    "preprocessing_enabled": true,
+    "binary_columns": [
+      "ppr",
+      "fuel",
+      "aip",
+      "industrialaction",
+      "powersupply",
+      "Diversion_Restriction"
+    ]
+  },
+  "records": [
+    {
+      "id": "YBBB_N4120/23",
+      "category": "navigation",
+      "raw_text": "A) YBCS E)LOC DME 'ICN' 109.5/32X RWY33 U/S\r\nEXC WITH 15MIN PN FOR OPR RQMNTS\n)\nNNNN",
+      "manual_fields": {
+        "airport": "YBCS",
+        "runway": "33",
+        "navaid_id": "ICN",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "YBBB_N4245/23",
+      "category": "navigation",
+      "raw_text": "A) YBCS E)LOC DME 'ICN' 109.5/32X RWY33 U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "YBCS",
+        "runway": "33",
+        "navaid_id": "ICN",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "YBBB_N0985/23",
+      "category": "navigation",
+      "raw_text": "A) YBCS E)DME 'ICN' 109.5/32X RWY 33 UNDERGOING FLTCK\r\nDO NOT USE, FALSE INDICATIONS POSSIBLE\r\nEXC WITH 15MIN PN FOR OPR RQMNTS\n)\nNNNN",
+      "manual_fields": {
+        "airport": "YBCS",
+        "runway": "33",
+        "navaid_id": "ICN",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "LFMM_F1625/23",
+      "category": "navigation",
+      "raw_text": "A) LFMP E)DME ATT 'PL' CHANEL 54Y RWY 33 U/S DUE TO MAINT DO NOT USE, \r\nPOSSIBLE FALSE INDICATIONS.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LFMP",
+        "runway": "33",
+        "navaid_id": "PL",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "YBBB_N0780/23",
+      "category": "navigation",
+      "raw_text": "A) YBCS E)LOC DME 'ICN' 109.5/32X RWY33 ON TEST, DO NOT USE\r\nFALSE INDICATIONS POSSIBLE\r\nEXC ON 30 MIN PN FOR OPR RQMNTS\n)\nNNNN",
+      "manual_fields": {
+        "airport": "YBCS",
+        "runway": "33",
+        "navaid_id": "ICN",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "YBBB_N0628/23",
+      "category": "navigation",
+      "raw_text": "A) YBCS E)LOC DME 'ICN' 109.5/32X RWY33 U/S\r\nDUE MAINT\r\nEXC ON 15 MIN PN FOR OPR RQMNTS\n)\nNNNN",
+      "manual_fields": {
+        "airport": "YBCS",
+        "runway": "33",
+        "navaid_id": "ICN",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "KZBW_A3174/23",
+      "category": "navigation",
+      "raw_text": "A) KBDL E)BDL NAV ILS RWY 33 DME U/S\n\n)\nNNNN",
+      "manual_fields": {
+        "airport": "KBDL",
+        "runway": "33",
+        "navaid_id": "BDL",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "EPWW_B5559/23",
+      "category": "navigation",
+      "raw_text": "A) EPDE E)ILS AND DME RWY 30 IDN CH28X U/S.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EPDE",
+        "runway": "30",
+        "navaid_id": "IDN",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "YBBB_N3822/23",
+      "category": "navigation",
+      "raw_text": "A) YPDN E)ILS DME 'IDN' 109.7/34X RWY 29 U/S DUE MAINT\n)\nNNNN",
+      "manual_fields": {
+        "airport": "YPDN",
+        "runway": "29",
+        "navaid_id": "IDN",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "LIMM_A8100/23",
+      "category": "navigation",
+      "raw_text": "A) LIMJ E)DME-P ASSOCIATED WITH ILS RWY28 UNSERVICEABLE\r\nREF AIP AD 2 LIMJ 1-8\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LIMJ",
+        "runway": "28",
+        "navaid_id": null,
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "YMMM_F0062/23",
+      "category": "navigation",
+      "raw_text": "A) YSRI E)DME 'IRI' 111.9/56X RWY 28 U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "YSRI",
+        "runway": "28",
+        "navaid_id": "IRI",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "LIMM_A6069/23",
+      "category": "navigation",
+      "raw_text": "A) LIMJ E)DME-P ASSOCIATED WITH ILS RWY28 ON TEST, DO NOT USE FALSE\r\nINDICATION\r\nPOSSIBLE.\r\nREF AIP AD 2 LIMJ 1-8\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LIMJ",
+        "runway": "28",
+        "navaid_id": null,
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "RCAA_A0901/23",
+      "category": "navigation",
+      "raw_text": "A) RCSS E)RWY 28 DME /ITLU/ CH 18X U/S DUE TO EQPT REPLACEMENT.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "RCSS",
+        "runway": "28",
+        "navaid_id": "ITLU",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "PHZH_A0020/24",
+      "category": "navigation",
+      "raw_text": "A) PHNL E)HNL NAV LOC TYPE DIRECTIONAL AID RWY 26L LOC/DME U/S\r\n\n)\nNNNN",
+      "manual_fields": {
+        "airport": "PHNL",
+        "runway": "26L",
+        "navaid_id": "HNL",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "KZLA_A2002/23",
+      "category": "navigation",
+      "raw_text": "A) KLAS E)LAS NAV LOC RWY 26L DME U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "KLAS",
+        "runway": "26L",
+        "navaid_id": "LOC",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "EHAA_A0372/23",
+      "category": "navigation",
+      "raw_text": "A) EHGG E)DME GRO CH36X ASSOCIATED WITH ILS RWY 23 OUT OF SERVICE.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EHGG",
+        "runway": "23",
+        "navaid_id": "GRO",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "EBBU_A3929/23",
+      "category": "navigation",
+      "raw_text": "A) EBLG E)RWY 22R DME IBI CH30Y U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EBLG",
+        "runway": "22R",
+        "navaid_id": "IBI",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "EBBU_A3864/23",
+      "category": "navigation",
+      "raw_text": "A) EBLG E)RWY 22R DME U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EBLG",
+        "runway": "22R",
+        "navaid_id": null,
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "YMMM_F0008/23",
+      "category": "navigation",
+      "raw_text": "A) YMES E)DME 'IES' 109.5 RWY 22 U/S DUE MAINT\n)\nNNNN",
+      "manual_fields": {
+        "airport": "YMES",
+        "runway": "22",
+        "navaid_id": "IES",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "YMMM_F0408/23",
+      "category": "navigation",
+      "raw_text": "A) YMES E)DME 'IES' 109.5/32X RWY 22 U/S DUE MAINT\n)\nNNNN",
+      "manual_fields": {
+        "airport": "YMES",
+        "runway": "22",
+        "navaid_id": "IES",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "YMMM_F0328/23",
+      "category": "navigation",
+      "raw_text": "A) YMES E)DME 'IES' 109.5/32X RWY 22 NOT AVBL DUE MAINT\n)\nNNNN",
+      "manual_fields": {
+        "airport": "YMES",
+        "runway": "22",
+        "navaid_id": "IES",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "YMMM_F0371/23",
+      "category": "navigation",
+      "raw_text": "A) YMES E)DME 'IES' 109.5/32X RWY 22 NOT AVBL\r\nDUE MAINT\n)\nNNNN",
+      "manual_fields": {
+        "airport": "YMES",
+        "runway": "22",
+        "navaid_id": "IES",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "LFRR_F0793/23",
+      "category": "navigation",
+      "raw_text": "A) LFRS E)VOR/DME NTS, VOR PART 115.500MHZ U/S :\r\nMAINTENANCE. DO NOT USE, POSSIBLE FALSE INDICATION.\r\nIF WEATHER CONDITIONS REQUIRE THE USE OF RWY 21, VOR NTS WILL BE \r\nBACK INTO SERVICE.\r\nACTUAL VOR UNAVAILABILITY ANNOUNCED ON ATIS.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LFRS",
+        "runway": "21",
+        "navaid_id": "NTS",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "LPPC_A3462/23",
+      "category": "navigation",
+      "raw_text": "A) LPPT E)DME ILB/LISBOA RWY20 CH28X U/S DUE TO MAINTENANCE.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LPPT",
+        "runway": "20",
+        "navaid_id": "ILB",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "RKRR_C3495/23",
+      "category": "navigation",
+      "raw_text": "A) RKSM E)DME FOR RWY 19 U/S DUE TO MAINT\n)\nNNNN",
+      "manual_fields": {
+        "airport": "RKSM",
+        "runway": "19",
+        "navaid_id": null,
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "RKRR_C2513/23",
+      "category": "navigation",
+      "raw_text": "A) RKSM E)DME RWY 19 OUT U/S DUE TO MAINT\n)\nNNNN",
+      "manual_fields": {
+        "airport": "RKSM",
+        "runway": "19",
+        "navaid_id": null,
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "RKRR_C0062/23",
+      "category": "navigation",
+      "raw_text": "A) RKSM E)DME RWY 19 U/S DUE TO MAINT\n)\nNNNN",
+      "manual_fields": {
+        "airport": "RKSM",
+        "runway": "19",
+        "navaid_id": null,
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "LECB_E3400/23",
+      "category": "navigation",
+      "raw_text": "A) LEMH E)DME RWY19 U/S FALSAS INDICACIONES\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LEMH",
+        "runway": "19",
+        "navaid_id": null,
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "LFMM_B3299/23",
+      "category": "navigation",
+      "raw_text": "A) LFMV E)LDG DME 'AN' RWY 17 CHANEL 42X U/S DUE TO MAINT: DO NOT USE, \r\nPOSSIBLE FALSE INDICATIONS.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LFMV",
+        "runway": "17",
+        "navaid_id": "AN",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "LFMM_B0672/23",
+      "category": "navigation",
+      "raw_text": "A) LFMV E)DME AN RWY 17 CH42X U/S DUE TO MAINT : DO NOT USE, POSSIBLE FALSE\r\n \r\nINDICATIONS.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LFMV",
+        "runway": "17",
+        "navaid_id": "AN",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "OEJD_A1715/23",
+      "category": "navigation",
+      "raw_text": "A) OEDR E)DME RWY 16R U/S.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "OEDR",
+        "runway": "16R",
+        "navaid_id": null,
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "OEJD_A1718/23",
+      "category": "navigation",
+      "raw_text": "A) OEDR E)ILS DME RWY 16R U/S.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "OEDR",
+        "runway": "16R",
+        "navaid_id": null,
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "ZGZU_A0014/23",
+      "category": "navigation",
+      "raw_text": "A) VMMC E)DME RWY16 MCS CH54X U/S DUE TO MAINTENANCE.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "VMMC",
+        "runway": "16",
+        "navaid_id": "MCS",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "ZGZU_A0108/23",
+      "category": "navigation",
+      "raw_text": "A) VMMC E)DME RWY16 MCS CH54X U/S DUE TO FLIGHT INSPECTION.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "VMMC",
+        "runway": "16",
+        "navaid_id": "MCS",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "OEJD_A1383/23",
+      "category": "navigation",
+      "raw_text": "A) OEGS E)DME RWY 15 U/S.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "OEGS",
+        "runway": "15",
+        "navaid_id": null,
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "ENOR_A1087/23",
+      "category": "navigation",
+      "raw_text": "A) ENAN E)DME AN/ANDOYA RWY 14, CH30Y U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "ENAN",
+        "runway": "14",
+        "navaid_id": "AN",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "LFMM_F0462/23",
+      "category": "navigation",
+      "raw_text": "A) LFML E)DME ML (CH 40 X) FRM ILS RWY13 L U/S:\r\nDO NOT USE IT FALSE INDICATIONS POSSIBILITY .\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LFML",
+        "runway": "13",
+        "navaid_id": "ML",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "SBRE_I0429/23",
+      "category": "navigation",
+      "raw_text": "A) SBSG E)DME SGA RWY 12 U/S DUE TO MAINT SER\n)\nNNNN",
+      "manual_fields": {
+        "airport": "SBSG",
+        "runway": "12",
+        "navaid_id": "SGA",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "SBRE_I0428/23",
+      "category": "navigation",
+      "raw_text": "A) SBSG E)DME ISG RWY 12 U/S DUE TO MAINT SER\n)\nNNNN",
+      "manual_fields": {
+        "airport": "SBSG",
+        "runway": "12",
+        "navaid_id": "ISG",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "EPWW_F1899/23",
+      "category": "navigation",
+      "raw_text": "A) EPTM E)TACAN TTM CH44X RWY 11 NOT AVBL.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EPTM",
+        "runway": "11",
+        "navaid_id": "TTM",
+        "navaid_type": "TACAN"
+      }
+    },
+    {
+      "id": "EKDK_A0256/23",
+      "category": "navigation",
+      "raw_text": "A) EKYT E)TACAN AAL/AALBORG 114X U/S.\r\nTACAN APP RWY 08L AND RWY 26R NOT AVAILABLE\r\nDUE TO MAINTENANCE.\r\nREF MIL NOTAM M0026/23.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EKYT",
+        "runway": "08L/26R",
+        "navaid_id": "AAL",
+        "navaid_type": "TACAN"
+      }
+    },
+    {
+      "id": "EISN_B0410/23",
+      "category": "navigation",
+      "raw_text": "A) EIKN E)VOR RWY 08 U/S.\r\nREF EIKN AD 2.24-16.1\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EIKN",
+        "runway": "08",
+        "navaid_id": null,
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "EPWW_F0296/23",
+      "category": "navigation",
+      "raw_text": "A) EPMB E)TACAN TMB CH118X RWY 07/25 U/S.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EPMB",
+        "runway": "2025-07-25 00:00:00",
+        "navaid_id": "TMB",
+        "navaid_type": "TACAN"
+      }
+    },
+    {
+      "id": "LECB_E1366/23",
+      "category": "navigation",
+      "raw_text": "A) LEBL E)DME ASSOCIATED TO RWY06L ILS U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LEBL",
+        "runway": "06L",
+        "navaid_id": null,
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "LECM_E1108/23",
+      "category": "navigation",
+      "raw_text": "A) LEVT E)DME ASSOCIATED TO RWY 04 ILS U/S. FALSE INDICATIONS\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LEVT",
+        "runway": "04",
+        "navaid_id": null,
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "RKRR_C0633/23",
+      "category": "navigation",
+      "raw_text": "A) RKNW E)TACAN WNJ CH53 U/S RWY 03/21\n)\nNNNN",
+      "manual_fields": {
+        "airport": "RKNW",
+        "runway": "03",
+        "navaid_id": "WNJ",
+        "navaid_type": "TACAN"
+      }
+    },
+    {
+      "id": "KZKC_A0993/23",
+      "category": "navigation",
+      "raw_text": "A) KMCI E)MCI NAV ILS RWY 01R DME U/S\r\n\n)\nNNNN",
+      "manual_fields": {
+        "airport": "KMCI",
+        "runway": "01R",
+        "navaid_id": "MCI",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "WBFC_D0411/23",
+      "category": "navigation",
+      "raw_text": "A) WBKW E)DVOR/DME VTW 115.6 MHZ CH 103X WITHDRAWN FOR MAINT\n)\nNNNN",
+      "manual_fields": {
+        "airport": "WBKW",
+        "runway": null,
+        "navaid_id": "VTW",
+        "navaid_type": "DVOR/DME"
+      }
+    },
+    {
+      "id": "UIII_U0549/23",
+      "category": "navigation",
+      "raw_text": "A) UIII E)TAKSIMO DME TKS 114.45MHZ U/S DUE MAINT.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "UIII",
+        "runway": null,
+        "navaid_id": "TKS",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "ZWUQ_C1258/23",
+      "category": "navigation",
+      "raw_text": "A) ZWUQ E)奇台VOR/DME 'QTV' 112.1MHZ/CH58X 不提供服务, 因设备停机维护.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZWUQ",
+        "runway": null,
+        "navaid_id": "QTV",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "KZSE_A0494/23",
+      "category": "navigation",
+      "raw_text": "A) KMWH E)/MWH/ VOR/DME U/S\r\n\n)\nNNNN",
+      "manual_fields": {
+        "airport": "KMWH",
+        "runway": null,
+        "navaid_id": "MWH",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "EDGG_B0328/23",
+      "category": "navigation",
+      "raw_text": "A) EDGG E)FRANKENSTEIN DVOR/DME FKS 117.50MHZ/CH122X ON TEST. DO NOT USE, FALSE INDICATIONS POSS. NAV AID NOT YET PUBLISHED IN AIP.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EDGG",
+        "runway": null,
+        "navaid_id": "FKS",
+        "navaid_type": "DVOR/DME"
+      }
+    },
+    {
+      "id": "RJJJ_N2601/23",
+      "category": "navigation",
+      "raw_text": "A) RJKN E)DME PORTION OF TOKUNOSHIMA VOR/DME/TKE-U/S DUE TO MAINT\n)\nNNNN",
+      "manual_fields": {
+        "airport": "RJKN",
+        "runway": null,
+        "navaid_id": "TKE",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "LFMM_F0771/23",
+      "category": "navigation",
+      "raw_text": "A) LFMO E)TACAN ORG CH31X U/S DUE TO MAINTENANCE :\r\nDO NOT USE, POSSIBLE FALSE INDICATION\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LFMO",
+        "runway": null,
+        "navaid_id": "ORG",
+        "navaid_type": "TACAN"
+      }
+    },
+    {
+      "id": "YBBB_N1436/23",
+      "category": "navigation",
+      "raw_text": "A) YBCG E)VOR 'CG' 112.3 U/S DUE MAINT\n)\nNNNN",
+      "manual_fields": {
+        "airport": "YBCG",
+        "runway": null,
+        "navaid_id": "CG",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "UHHH_A2272/23",
+      "category": "navigation",
+      "raw_text": "A) UHSS E)DVORDME YS 114.9 MHZ U/S.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "UHSS",
+        "runway": null,
+        "navaid_id": "YS",
+        "navaid_type": "DVORDME"
+      }
+    },
+    {
+      "id": "UHHH_U0546/23",
+      "category": "navigation",
+      "raw_text": "A) UHHH E)YUZHNO-SAKHALINSK/KHOMUTO DVORDME YS 114.9 MHZ U/S.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "UHHH",
+        "runway": null,
+        "navaid_id": "YS",
+        "navaid_type": "DVORDME"
+      }
+    },
+    {
+      "id": "SKED_A0767/23",
+      "category": "navigation",
+      "raw_text": "A) SKED E)VOR/DME NVA FREQ 115.8 MHZ CH 105-X U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "SKED",
+        "runway": null,
+        "navaid_id": "NVA",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "KZAB_A0735/23",
+      "category": "navigation",
+      "raw_text": "A) KABQ E)ABQ NAV TACAN U/S\r\n\n)\nNNNN",
+      "manual_fields": {
+        "airport": "KABQ",
+        "runway": null,
+        "navaid_id": "ABQ",
+        "navaid_type": "TACAN"
+      }
+    },
+    {
+      "id": "NZZC_B3096/23",
+      "category": "navigation",
+      "raw_text": "A) NZNS E)113.1 MHZ 'NS' VOR/DME WITHDRAWN MAINT\r\nAVBL 15 MIN PN TEL ATC +64 3 547 9799\n)\nNNNN",
+      "manual_fields": {
+        "airport": "NZNS",
+        "runway": null,
+        "navaid_id": "NS",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "LECB_E2255/23",
+      "category": "navigation",
+      "raw_text": "A) LEAL E)VOR/DME ALT 113.800 MHZ/CH85X U/S. RADAR ASSISTANCE\r\nWILL BE PROVIDED IF REQUIRED. FALSE INDICATIONS\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LEAL",
+        "runway": null,
+        "navaid_id": "ALT",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "LFRR_F0770/23",
+      "category": "navigation",
+      "raw_text": "A) LFRN E)VOR/DME 'REN' 109.250MHZ/CH29Y, VOR PART U/S DUE TO MAINT: DO NOT\r\n \r\nUSE, POSSIBLE FALSE INDICATIONS.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LFRN",
+        "runway": null,
+        "navaid_id": "REN",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "EBBU_A2030/23",
+      "category": "navigation",
+      "raw_text": "A) EBBU E)COSTA DVOR/DME COA FREQ 110.050MHZ/CH37Y U/S. FALSE RADIATIONS POSSIBLE. DO NOT USE\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EBBU",
+        "runway": null,
+        "navaid_id": "COA",
+        "navaid_type": "DVOR/DME"
+      }
+    },
+    {
+      "id": "EGTT_U3063/23",
+      "category": "navigation",
+      "raw_text": "A) EGVN E)TACAN BZN/BRIZE NORTON FREQ 111.900MHZ CH56X ON MAINT\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EGVN",
+        "runway": null,
+        "navaid_id": "BZN",
+        "navaid_type": "TACAN"
+      }
+    },
+    {
+      "id": "EBBU_A2035/23",
+      "category": "navigation",
+      "raw_text": "A) EBBU E)KOKSY DVOR KOK FREQ 114.500MHZ U/S DUE TO MAINT. FALSE RADIATIONS POSSIBLE. DO NOT USE\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EBBU",
+        "runway": null,
+        "navaid_id": "KOK",
+        "navaid_type": "DVOR"
+      }
+    },
+    {
+      "id": "WIIF_A1264/23",
+      "category": "navigation",
+      "raw_text": "A) WIHH E)VOR/DME HLM FREQ 113.30MHZ/CH-80X U/S DUE TO MAINT\n)\nNNNN",
+      "manual_fields": {
+        "airport": "WIHH",
+        "runway": null,
+        "navaid_id": "HLM",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "LFMM_F0774/23",
+      "category": "navigation",
+      "raw_text": "A) LFML E)VORDME MRM, VOR PART 108.800MHZ U/S DUE TO MAINT :\r\nDO NOT USE, POSSIBLE FALSE INDICATIONS\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LFML",
+        "runway": null,
+        "navaid_id": "MRM",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "LECB_E2270/23",
+      "category": "navigation",
+      "raw_text": "A) LEBL E)DME PRA CH90X U/S. AVBL PPR 30MIN\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LEBL",
+        "runway": null,
+        "navaid_id": "PRA",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "LECB_E2276/23",
+      "category": "navigation",
+      "raw_text": "A) LEBL E)DVOR VLA 113.150MHZ U/S. FALSE INDICATIONS\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LEBL",
+        "runway": null,
+        "navaid_id": "VLA",
+        "navaid_type": "DVOR"
+      }
+    },
+    {
+      "id": "LECB_E2272/23",
+      "category": "navigation",
+      "raw_text": "A) LEBL E)DME VLA CH78Y U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LEBL",
+        "runway": null,
+        "navaid_id": "VLA",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "LECB_E2282/23",
+      "category": "navigation",
+      "raw_text": "A) LEMH E)DVOR MHN FREQ 112.600MHZ U/S. FALSE INDICATIONS\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LEMH",
+        "runway": null,
+        "navaid_id": "MHN",
+        "navaid_type": "DVOR"
+      }
+    },
+    {
+      "id": "KZDC_A1786/23",
+      "category": "navigation",
+      "raw_text": "A) KIAD E)/CSN/ NAV VOR U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "KIAD",
+        "runway": null,
+        "navaid_id": "CSN",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "SBAZ_O0369/23",
+      "category": "navigation",
+      "raw_text": "A) SBAZ E)DME RCO CH111X U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "SBAZ",
+        "runway": null,
+        "navaid_id": "RCO",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "NZZC_B3123/23",
+      "category": "navigation",
+      "raw_text": "A) NZNS E)113.1 MHZ 'NS' VOR/DME WITHDRAWN MAINT. AVBL WITH 15 MIN PN TO\r\n ATC\r\nTEL +64 3 547 9799\n)\nNNNN",
+      "manual_fields": {
+        "airport": "NZNS",
+        "runway": null,
+        "navaid_id": "NS",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "LFFF_F0766/23",
+      "category": "navigation",
+      "raw_text": "A) LFOE E)VORTAC 'EVX' CH71X, TACAN PART U/S DUE TO MAINT: DO NOT USE, \r\nPOSSIBLE FALSE INDICATIONS.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LFOE",
+        "runway": null,
+        "navaid_id": "EVX",
+        "navaid_type": "TACAN"
+      }
+    },
+    {
+      "id": "EFIN_B0891/23",
+      "category": "navigation",
+      "raw_text": "A) EFIN E)DME KI 109.900MHZ U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EFIN",
+        "runway": null,
+        "navaid_id": "KI",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "EFIN_B0894/23",
+      "category": "navigation",
+      "raw_text": "A) EFIN E)DME KNI 114.900MHZ U/S DUE TO MAINT, DO NOT USE. \r\nFALSE INDICATIONS POSSIBLE\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EFIN",
+        "runway": null,
+        "navaid_id": "KNI",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "ESAA_A0499/23",
+      "category": "navigation",
+      "raw_text": "A) ESAA E)VOR/DME SUM/STORUMAN CH110X ON TEST, DO NOT USE\n)\nNNNN",
+      "manual_fields": {
+        "airport": "ESAA",
+        "runway": null,
+        "navaid_id": "SUM",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "OIIX_A1556/23",
+      "category": "navigation",
+      "raw_text": "A) OISS E)DVOR/DME SYZ FREQ 117.800 MHZ CH 125X NOT OPR. \n)\nNNNN",
+      "manual_fields": {
+        "airport": "OISS",
+        "runway": null,
+        "navaid_id": "SYZ",
+        "navaid_type": "DVOR/DME"
+      }
+    },
+    {
+      "id": "LRBB_A1728/23",
+      "category": "navigation",
+      "raw_text": "A) LRBB E)DVOR/DME GLT 108.200MHZ/CH19X ON TEST, DO NOT USE\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LRBB",
+        "runway": null,
+        "navaid_id": "GLT",
+        "navaid_type": "DVOR/DME"
+      }
+    },
+    {
+      "id": "KZHU_A0573/23",
+      "category": "navigation",
+      "raw_text": "A) KMSY E)/RQR/ NAV VOR/DME U/S\r\n\n)\nNNNN",
+      "manual_fields": {
+        "airport": "KMSY",
+        "runway": null,
+        "navaid_id": "RQR",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "KZKC_A2666/23",
+      "category": "navigation",
+      "raw_text": "A) KSTL E)/TOY/ TACAN AZM U/S\r\n\n)\nNNNN",
+      "manual_fields": {
+        "airport": "KSTL",
+        "runway": null,
+        "navaid_id": "TOY",
+        "navaid_type": "TACAN"
+      }
+    },
+    {
+      "id": "KZMA_A0760/23",
+      "category": "navigation",
+      "raw_text": "A) KPBI E)PBI NAV TACAN U/S\r\n\n)\nNNNN",
+      "manual_fields": {
+        "airport": "KPBI",
+        "runway": null,
+        "navaid_id": "PBI",
+        "navaid_type": "TACAN"
+      }
+    },
+    {
+      "id": "EFIN_B0906/23",
+      "category": "navigation",
+      "raw_text": "A) EFKK E)DME KK 109.300MHZ U/S DUE TO MAINT, DO NOT USE.\r\nFALSE INDICATIONS POSSIBLE\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EFKK",
+        "runway": null,
+        "navaid_id": "KK",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "KZAK_A0015/23",
+      "category": "navigation",
+      "raw_text": "A) PKMJ E)/MAJ/ DME U/S\r\n\n)\nNNNN",
+      "manual_fields": {
+        "airport": "PKMJ",
+        "runway": null,
+        "navaid_id": "MAJ",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "EDGG_C1468/23",
+      "category": "navigation",
+      "raw_text": "A) EDLW E)WICKEDE DVOR/DME DOR 108.65/CH23Y ON MAINTENANCE. \r\nDO NOT USE. FALSE INDICATIONS POSSIBLE.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EDLW",
+        "runway": null,
+        "navaid_id": "DOR",
+        "navaid_type": "DVOR/DME"
+      }
+    },
+    {
+      "id": "ZHWH_C1972/23",
+      "category": "navigation",
+      "raw_text": "A) ZHCC E)尉氏VOR/DME 'DWS' 117.4MHZ/CH121X 不提供使用, 因设备维护.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZHCC",
+        "runway": null,
+        "navaid_id": "DWS",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "ZHWH_C1973/23",
+      "category": "navigation",
+      "raw_text": "A) ZHCC E)中原VOR/DME 'DZY' 116.8MHZ/CH115X 不提供使用, 因设备维护.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZHCC",
+        "runway": null,
+        "navaid_id": "DZY",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "LRBB_A1744/23",
+      "category": "navigation",
+      "raw_text": "A) LRBB E)DVOR/DME STJ 113.200MHZ/CH 79X U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LRBB",
+        "runway": null,
+        "navaid_id": "STJ",
+        "navaid_type": "DVOR/DME"
+      }
+    },
+    {
+      "id": "SKEC_A0761/23",
+      "category": "navigation",
+      "raw_text": "A) SKEC E)VOR/DME CTG 112.30 MHZ CH70X U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "SKEC",
+        "runway": null,
+        "navaid_id": "CTG",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "GCCC_E2222/23",
+      "category": "navigation",
+      "raw_text": "A) GCXO E)DVOR LRO 116.200MHZ U/S. FALSE INDICATIONS\n)\nNNNN",
+      "manual_fields": {
+        "airport": "GCXO",
+        "runway": null,
+        "navaid_id": "LRO",
+        "navaid_type": "DVOR"
+      }
+    },
+    {
+      "id": "GCCC_E2223/23",
+      "category": "navigation",
+      "raw_text": "A) GCXO E)DVOR TFN 117.700MHZ U/S. FALSE INDICATIONS\n)\nNNNN",
+      "manual_fields": {
+        "airport": "GCXO",
+        "runway": null,
+        "navaid_id": "TFN",
+        "navaid_type": "DVOR"
+      }
+    },
+    {
+      "id": "LFFF_F0767/23",
+      "category": "navigation",
+      "raw_text": "A) LFOP E)VOR ROU 116.800MHZ U/S :\r\nDO NOT USE, POSSIBLE FALSE INDICATIONS.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LFOP",
+        "runway": null,
+        "navaid_id": "ROU",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "LTAA_A3240/23",
+      "category": "navigation",
+      "raw_text": "A) LTAC E)BAG VOR/DME 113.1MHZ/CH78X,PART OF DME U/S.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LTAC",
+        "runway": null,
+        "navaid_id": "BAG",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "LFBB_F0768/23",
+      "category": "navigation",
+      "raw_text": "A) LFBT E)VOR/DME 'TBO' 113.900MHZ/CH86X, VOR PART U/S.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LFBT",
+        "runway": null,
+        "navaid_id": "TBO",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "LECM_E2233/23",
+      "category": "navigation",
+      "raw_text": "A) LEBB E)DVOR BLV 115.900 ON TEST, FALSE INDICATIONS\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LEBB",
+        "runway": null,
+        "navaid_id": "BLV",
+        "navaid_type": "DVOR"
+      }
+    },
+    {
+      "id": "EISN_B0509/23",
+      "category": "navigation",
+      "raw_text": "A) EISN E)DME WTP/WOLFTRAP CH110X U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EISN",
+        "runway": null,
+        "navaid_id": "WTP",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "LECM_E2234/23",
+      "category": "navigation",
+      "raw_text": "A) LEBB E)DME BLV CH106X ON TEST, FALSE INDICATIONS\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LEBB",
+        "runway": null,
+        "navaid_id": "BLV",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "KZID_A1204/23",
+      "category": "navigation",
+      "raw_text": "A) KDAY E)/APE/ NAV TACAN U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "KDAY",
+        "runway": null,
+        "navaid_id": "APE",
+        "navaid_type": "TACAN"
+      }
+    },
+    {
+      "id": "KZDC_A1771/23",
+      "category": "navigation",
+      "raw_text": "A) KIAD E)/BRV/ NAV TACAN U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "KIAD",
+        "runway": null,
+        "navaid_id": "BRV",
+        "navaid_type": "TACAN"
+      }
+    },
+    {
+      "id": "LECM_E2236/23",
+      "category": "navigation",
+      "raw_text": "A) LEBB E)DME BLV CH106X ON TEST. FALSE INDICATIONS\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LEBB",
+        "runway": null,
+        "navaid_id": "BLV",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "LPPO_A1830/23",
+      "category": "navigation",
+      "raw_text": "A) LPPO E)SAO JORGE DVOR/DME VAP FREQ 113.000MHZ/CH77X VOR PART U/S.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LPPO",
+        "runway": null,
+        "navaid_id": "VAP",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "KZOB_A0784/23",
+      "category": "navigation",
+      "raw_text": "A) KAGC E)AGC NAV DME U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "KAGC",
+        "runway": null,
+        "navaid_id": "AGC",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "KZFW_A0144/23",
+      "category": "navigation",
+      "raw_text": "A) KGRK E)/GRK/ NAV VOR U/S\r\n\n)\nNNNN",
+      "manual_fields": {
+        "airport": "KGRK",
+        "runway": null,
+        "navaid_id": "GRK",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "EDMM_A2185/23",
+      "category": "navigation",
+      "raw_text": "A) EDDC E)HERMSDORF DVOR/DME HDO 108.65MHZ/CH23Y ON MAINT. DO NOT USE, \r\nFALSE INDICATIONS POSS.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EDDC",
+        "runway": null,
+        "navaid_id": "HDO",
+        "navaid_type": "DVOR/DME"
+      }
+    },
+    {
+      "id": "EDGG_A2186/23",
+      "category": "navigation",
+      "raw_text": "A) EDDS E)STUTTGART DVOR/DME STG 116.85MHZ/CH115Y, DME PART OUT OF\r\n SERVICE.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EDDS",
+        "runway": null,
+        "navaid_id": "STG",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "EDMM_A2191/23",
+      "category": "navigation",
+      "raw_text": "A) EDDM E)MAISACH DVOR/DME MAH 115.20MHZ/CH99X, DVOR PART U/S.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EDDM",
+        "runway": null,
+        "navaid_id": "MAH",
+        "navaid_type": "DVOR"
+      }
+    },
+    {
+      "id": "ESAA_A0512/23",
+      "category": "navigation",
+      "raw_text": "A) ESAA E)VOR/DME SUM/STORUMAN 116.3MHZ CH110X U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "ESAA",
+        "runway": null,
+        "navaid_id": "SUM",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "CZEG_F1198/23",
+      "category": "navigation",
+      "raw_text": "A) CYQU E)GRANDE PRAIRIE DME YQU 113.1MHZ/CH78X U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "CYQU",
+        "runway": null,
+        "navaid_id": "YQU",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "EHAA_A0922/23",
+      "category": "navigation",
+      "raw_text": "A) EHAM E)SCHIPHOL DVOR/DME SPL 108.400MHZ/CH21X OUT OF SERVICE.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EHAM",
+        "runway": null,
+        "navaid_id": "SPL",
+        "navaid_type": "DVOR/DME"
+      }
+    },
+    {
+      "id": "NZZC_B3149/23",
+      "category": "navigation",
+      "raw_text": "A) NZNS E)113.1 MHZ 'NS' VOR/DME WITHDRAWN MAINT. AVBL WITH 15 MIN PN TO\r\nATC TEL +64 3 547 9799.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "NZNS",
+        "runway": null,
+        "navaid_id": "NS",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "LECB_E2333/23",
+      "category": "navigation",
+      "raw_text": "A) LEPA E)VOR CDP 112.900MHZ NOT AVBL DUE TO MAINTENANCE\r\nDO NOT USE.FALSE INDICATIONS POSSIBLE\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LEPA",
+        "runway": null,
+        "navaid_id": "CDP",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "SBRE_I0322/23",
+      "category": "navigation",
+      "raw_text": "A) SBRE E)VOR (DVOR) MSS U/S BTN RDL 013 AND 023\n)\nNNNN",
+      "manual_fields": {
+        "airport": "SBRE",
+        "runway": null,
+        "navaid_id": "MSS",
+        "navaid_type": "DVOR"
+      }
+    },
+    {
+      "id": "NZZC_B3150/23",
+      "category": "navigation",
+      "raw_text": "A) NZNS E)113.1 MHZ 'NS' VOR/DME WITHDRAWN MAINT. AVBL WITH 30 MIN PN TO\r\nATC TEL +64 3 547 9799.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "NZNS",
+        "runway": null,
+        "navaid_id": "NS",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "EGPX_U3012/23",
+      "category": "navigation",
+      "raw_text": "A) EGQS E)TACAN LSM/LOSSIEMOUTH 111.300MHZ CH50X U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EGQS",
+        "runway": null,
+        "navaid_id": "LSM",
+        "navaid_type": "TACAN"
+      }
+    },
+    {
+      "id": "CZUL_H1168/23",
+      "category": "navigation",
+      "raw_text": "A) CYSG E)BEAUCE (ST-GEORGES) DME VLV 117.2MHZ/CH119X U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "CYSG",
+        "runway": null,
+        "navaid_id": "VLV",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "CZUL_H1167/23",
+      "category": "navigation",
+      "raw_text": "A) CYNA E)NATASH VOR YNA 113.6MHZ U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "CYNA",
+        "runway": null,
+        "navaid_id": "YNA",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "LFFF_F0780/23",
+      "category": "navigation",
+      "raw_text": "A) LFOA E)TACAN AVD CH43X U/S DUE TO MAINT : DO NOT USE BECAUSE POSSIBLE \r\nFALSE INDICATIONS.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LFOA",
+        "runway": null,
+        "navaid_id": "AVD",
+        "navaid_type": "TACAN"
+      }
+    },
+    {
+      "id": "BGGL_B0718/23",
+      "category": "navigation",
+      "raw_text": "A) BGGH E)DME INK 108,95 MHZ CH26Y OUT OF SERVICE DUE TO MAINTENANCE\n)\nNNNN",
+      "manual_fields": {
+        "airport": "BGGH",
+        "runway": null,
+        "navaid_id": "INK",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "CZQX_H1163/23",
+      "category": "navigation",
+      "raw_text": "A) CYQX E)GANDER VOR/DME YQX 112.7MHZ/CH74X U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "CYQX",
+        "runway": null,
+        "navaid_id": "YQX",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "LPPO_A1671/23",
+      "category": "navigation",
+      "raw_text": "A) LPHR E)VOR VFL/HORTA 112.700MHZ U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LPHR",
+        "runway": null,
+        "navaid_id": "VFL",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "ZSHA_C2494/23",
+      "category": "navigation",
+      "raw_text": "A) ZSLY E)临沂 VOR/DME 'LNY '112.8MHZ/CH75X , 仅供测试, 不提供使用 , 因校飞 .\n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZSLY",
+        "runway": null,
+        "navaid_id": "LNY",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "LFBB_F0721/23",
+      "category": "navigation",
+      "raw_text": "A) LFBT E)VOR TBO 113.900MHZ U/S,\r\nDO NOT USE,POSSIBLE FALSE INDICATIONS.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LFBT",
+        "runway": null,
+        "navaid_id": "TBO",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "ZPKM_C2242/23",
+      "category": "navigation",
+      "raw_text": "A) ZPJH E)橄榄坝VOR/DME 'JHG' 112.5MHZ/CH72X 不提供使\r\n用, 因校飞.\r\n \n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZPJH",
+        "runway": null,
+        "navaid_id": "JHG",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "OEJD_A0839/23",
+      "category": "navigation",
+      "raw_text": "A) OEGS E)VOR GAS 117.1 MHZ U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "OEGS",
+        "runway": null,
+        "navaid_id": "GAS",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "YBBB_N1359/23",
+      "category": "navigation",
+      "raw_text": "A) YWLM E)TACAN 'WLM' 110.2/39X U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "YWLM",
+        "runway": null,
+        "navaid_id": "WLM",
+        "navaid_type": "TACAN"
+      }
+    },
+    {
+      "id": "CZEG_F1063/23",
+      "category": "navigation",
+      "raw_text": "A) CYCB E)CAMBRIDGE BAY VOR YCB 112.7MHZ U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "CYCB",
+        "runway": null,
+        "navaid_id": "YCB",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "OEJD_A0837/23",
+      "category": "navigation",
+      "raw_text": "A) OEPA E)TACAN HFR CH 78X FLTCK INPR.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "OEPA",
+        "runway": null,
+        "navaid_id": "HFR",
+        "navaid_type": "TACAN"
+      }
+    },
+    {
+      "id": "GMMM_E2087/23",
+      "category": "navigation",
+      "raw_text": "A) GEML E)DME MLL CH121X U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "GEML",
+        "runway": null,
+        "navaid_id": "MLL",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "KZMA_A1115/23",
+      "category": "navigation",
+      "raw_text": "A) KMIA E)/ZBV/ NAV VOR U/S\r\n\n)\nNNNN",
+      "manual_fields": {
+        "airport": "KMIA",
+        "runway": null,
+        "navaid_id": "ZBV",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "LFRR_F0719/23",
+      "category": "navigation",
+      "raw_text": "A) LFRB E)ARE VOR 112.500MHZ U/S.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LFRB",
+        "runway": null,
+        "navaid_id": "ARE",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "LSAS_A0265/23",
+      "category": "navigation",
+      "raw_text": "A) LSAS E)WILLISAU VOR/DME WIL 116.900 U/S DUE TO REPLACEMENT.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LSAS",
+        "runway": null,
+        "navaid_id": "WIL",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "KZHU_A0591/23",
+      "category": "navigation",
+      "raw_text": "A) KMSY E)RQR NAV VOR/DME U/S\r\n\n)\nNNNN",
+      "manual_fields": {
+        "airport": "KMSY",
+        "runway": null,
+        "navaid_id": "RQR",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "LIMM_A3137/23",
+      "category": "navigation",
+      "raw_text": "A) LIMM E)TACAN 'CEV' CH 83X NOT AVBL DUE TO MAINT.\r\nREF AIP ENR 4.1.2-1\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LIMM",
+        "runway": null,
+        "navaid_id": "CEV",
+        "navaid_type": "TACAN"
+      }
+    },
+    {
+      "id": "KZOB_A0785/23",
+      "category": "navigation",
+      "raw_text": "A) KAGC E)/AGC/ NAV VOR/DME U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "KAGC",
+        "runway": null,
+        "navaid_id": "AGC",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "ZPKM_C2449/23",
+      "category": "navigation",
+      "raw_text": "A) ZUUU E)双流VOR/DME 'CTU' 115.7MHZ/CH104X 不提供使用, 因维护.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZUUU",
+        "runway": null,
+        "navaid_id": "CTU",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "UHHH_U0554/23",
+      "category": "navigation",
+      "raw_text": "A) UHHH E)ITURUP VORDME PTR 110.60 MHZ: VOR NOT AVBL.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "UHHH",
+        "runway": null,
+        "navaid_id": "PTR",
+        "navaid_type": "VORDME"
+      }
+    },
+    {
+      "id": "LTAA_A3274/23",
+      "category": "navigation",
+      "raw_text": "A) LTAS E)VOR/DME 109.6 MHZ/CH33X, DME PART U/S.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LTAS",
+        "runway": null,
+        "navaid_id": null,
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "LIMM_B2570/23",
+      "category": "navigation",
+      "raw_text": "A) LIPO E)BRESCIA TVOR/DME BSA 117.70MHZ CH 124X ON TEST DUE TO FLTCK, DO\nNOT USE FALSE INDICATION POSSIBLE.\nRMK: TVOR/DME ACTIVATED ON TACTICAL  BASE.\nREF  AIP AD2 LIPO 1-7\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LIPO",
+        "runway": null,
+        "navaid_id": "BSA",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "EDGG_A2170/23",
+      "category": "navigation",
+      "raw_text": "A) EDDK E)WIPPER VOR WYP 109.60MHZ ON TEST, DO NOT USE, FALSE INDICATIONS POSS.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EDDK",
+        "runway": null,
+        "navaid_id": "WYP",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "LIMM_B2571/23",
+      "category": "navigation",
+      "raw_text": "A) LIPX E)BRESCIA TVOR/DME  ' BSA '  117.70MHZ CH 124X ON TEST DUE TO\nFLTCK, DO\nNOT USE FALSE INDICATION POSSIBLE.\nRMK: TVOR/DME ACTIVATED ON TACTICAL  BASE.\nREF  AIP AD2 LIPX 1-8\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LIPX",
+        "runway": null,
+        "navaid_id": "BSA",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "LRBB_A1798/23",
+      "category": "navigation",
+      "raw_text": "A) LRBB E)VOR/DME FLR 112.200/CH 59X U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LRBB",
+        "runway": null,
+        "navaid_id": "FLR",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "LIMM_B2572/23",
+      "category": "navigation",
+      "raw_text": "A) LIMP E)BRESCIA TVOR/DME 'BSA' 117.70MHZ CH 124X ON TEST DUE TO FLTCK, DO\nNOT USE FALSE INDICATION POSSIBLE.\nRMK: TVOR/DME ACTIVATED ON TACTICAL  BASE.\nREF  AIP AD2 LIMP 1-7\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LIMP",
+        "runway": null,
+        "navaid_id": "BSA",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "EDGG_A2173/23",
+      "category": "navigation",
+      "raw_text": "A) EDDK E)KOELN-BONN DME KID 111.65MHZ/53Y ON TEST, DO NOT USE, FALSE INDICATIONS POSS.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EDDK",
+        "runway": null,
+        "navaid_id": "KID",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "EDGG_A2174/23",
+      "category": "navigation",
+      "raw_text": "A) EDDG E)HAMM DVOR/DME HMM 115.65MHZ/103Y ON TEST, DO NOT USE, FALSE \r\nINDICATIONS POSS.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EDDG",
+        "runway": null,
+        "navaid_id": "HMM",
+        "navaid_type": "DVOR/DME"
+      }
+    },
+    {
+      "id": "ZGZU_C2011/23",
+      "category": "navigation",
+      "raw_text": "A) ZGCJ E)芷江DME 'ZHJ' CH125X 不提供使用, 因校\r\n飞.\r\n \n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZGCJ",
+        "runway": null,
+        "navaid_id": "ZHJ",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "LHCC_A2436/23",
+      "category": "navigation",
+      "raw_text": "A) LHCC E)SAJOHIDVEG DVOR/DME SAG DVOR PART FREQ 114.4MHZ OUT OF SERVICE.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LHCC",
+        "runway": null,
+        "navaid_id": "SAG",
+        "navaid_type": "DVOR"
+      }
+    },
+    {
+      "id": "LECB_E2294/23",
+      "category": "navigation",
+      "raw_text": "A) LEAL E)VOR/DME ALT 113.800MHZ/CH85X ON TEST DUE TO CLBR FLT.\r\nFALSE INDICATIONS. RADAR ASSISTANCE WILL BE PROVIDED\r\nIF REQUIRED\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LEAL",
+        "runway": null,
+        "navaid_id": "ALT",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "LRBB_A1801/23",
+      "category": "navigation",
+      "raw_text": "A) LRCL E)DVOR CLJ 111.200MHZ U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LRCL",
+        "runway": null,
+        "navaid_id": "CLJ",
+        "navaid_type": "DVOR"
+      }
+    },
+    {
+      "id": "LHCC_A2437/23",
+      "category": "navigation",
+      "raw_text": "A) LHCC E)SAJOHIDVEG DVOR/DME SAG DME PART CH91X OUT OF SERVICE.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LHCC",
+        "runway": null,
+        "navaid_id": "SAG",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "ENOR_A2698/23",
+      "category": "navigation",
+      "raw_text": "A) ENHD E)KARMOY DVOR/DME 115.15MHZ/CH98Y KRM, VOR PART U/S DUE MAINT.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "ENHD",
+        "runway": null,
+        "navaid_id": "KRM",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "LECB_E2298/23",
+      "category": "navigation",
+      "raw_text": "A) LEPA E)DVOR CDP 112.900MHZ U/S. FALSE INDICATIONS\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LEPA",
+        "runway": null,
+        "navaid_id": "CDP",
+        "navaid_type": "DVOR"
+      }
+    },
+    {
+      "id": "ZPKM_C2461/23",
+      "category": "navigation",
+      "raw_text": "A) ZPWS E)普者黑VOR/DME 'WSH' 115.6MHZ/CH103X 不提供\r\n使用, 因校飞.\r\n \n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZPWS",
+        "runway": null,
+        "navaid_id": "WSH",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "USTV_U0557/23",
+      "category": "navigation",
+      "raw_text": "A) USTV E)NIZHNEVARTOVSK DVORDME NWK 112.3 MHZ U/S.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "USTV",
+        "runway": null,
+        "navaid_id": "NWK",
+        "navaid_type": "DVORDME"
+      }
+    },
+    {
+      "id": "EDGG_A2181/23",
+      "category": "navigation",
+      "raw_text": "A) EDLW E)WICKEDE DVOR/DME DOR 108.65/CH23Y U/S. UNRELIABLE DISREGARD ALL \r\nSIGNALS.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EDLW",
+        "runway": null,
+        "navaid_id": "DOR",
+        "navaid_type": "DVOR/DME"
+      }
+    },
+    {
+      "id": "EGTT_B1112/23",
+      "category": "navigation",
+      "raw_text": "A) EGKB E)VOR/DME BIG/BIGGIN HILL 115.10MHZ CH098X DME PART U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EGKB",
+        "runway": null,
+        "navaid_id": "BIG",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "EGTT_B1113/23",
+      "category": "navigation",
+      "raw_text": "A) EGTT E)VOR/DME BCN/BRECON 117.45MHZ CH121Y VOR PART U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EGTT",
+        "runway": null,
+        "navaid_id": "BCN",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "EGPX_B1115/23",
+      "category": "navigation",
+      "raw_text": "A) EGPB E)VOR/DME SUM/SUMBURGH 117.35MHZ CH120Y BOTH PARTS U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EGPB",
+        "runway": null,
+        "navaid_id": "SUM",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "LFBB_F0779/23",
+      "category": "navigation",
+      "raw_text": "A) LFBT E)VOR/DME TBO 113.900/CH86X, VOR PART U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LFBT",
+        "runway": null,
+        "navaid_id": "TBO",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "LECB_E2116/23",
+      "category": "navigation",
+      "raw_text": "A) LEPA E)VOR CDP 112.900MHZ U/S. NOT USABLE. FALSE INDICATIONS\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LEPA",
+        "runway": null,
+        "navaid_id": "CDP",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "ZPKM_C2278/23",
+      "category": "navigation",
+      "raw_text": "A) ZUWL E)武隆DME 'CWL' CH103Y 不提供使用, 因校\r\n飞.\r\n \n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZUWL",
+        "runway": null,
+        "navaid_id": "CWL",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "OEJD_A0871/23",
+      "category": "navigation",
+      "raw_text": "A) OEJD E)DME RGB CH 102X U/S.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "OEJD",
+        "runway": null,
+        "navaid_id": "RGB",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "OEJD_A0870/23",
+      "category": "navigation",
+      "raw_text": "A) OEDM E)DVOR/DME DAW 116.1 MHZ CH 108X U/S.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "OEDM",
+        "runway": null,
+        "navaid_id": "DAW",
+        "navaid_type": "DVOR/DME"
+      }
+    },
+    {
+      "id": "PHZH_A1620/23",
+      "category": "navigation",
+      "raw_text": "A) PHNL E)CKH NAV VOR U/S\r\n\n)\nNNNN",
+      "manual_fields": {
+        "airport": "PHNL",
+        "runway": null,
+        "navaid_id": "CKH",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "KZAB_A0711/23",
+      "category": "navigation",
+      "raw_text": "A) KABQ E)/ABQ/ NAV VOR U/S\r\n\n)\nNNNN",
+      "manual_fields": {
+        "airport": "KABQ",
+        "runway": null,
+        "navaid_id": "ABQ",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "SBBS_J0357/23",
+      "category": "navigation",
+      "raw_text": "A) SBBS E)VOR/DME SCP FREQ 115.40 MHZ CH 101X U/S DUE TO MAINT SER\n)\nNNNN",
+      "manual_fields": {
+        "airport": "SBBS",
+        "runway": null,
+        "navaid_id": "SCP",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "SKED_A0720/23",
+      "category": "navigation",
+      "raw_text": "A) SKBG E)DME IBGA CH 44-X U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "SKBG",
+        "runway": null,
+        "navaid_id": "IBGA",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "LECB_E2131/23",
+      "category": "navigation",
+      "raw_text": "A) LEAL E)VOR/DME ALT 113.800MHZ/CH85X U/S. FALSE INDICATIONS. \r\nRADAR ASISTANCE WILL BE PROVIDED IF REQUIRED\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LEAL",
+        "runway": null,
+        "navaid_id": "ALT",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "LFBB_F0741/23",
+      "category": "navigation",
+      "raw_text": "A) LFBM E)VOR LGH U/S :\r\nMAINTENANCE (CALIBRATION). DO NOT USE, POSSIBLE FALSE INDICATION.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LFBM",
+        "runway": null,
+        "navaid_id": "LGH",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "ENOR_A2523/23",
+      "category": "navigation",
+      "raw_text": "A) ENRM E)RVK/REORVIK VOR/DME 112.7MHZ/CH74X U/S DUE WIP\n)\nNNNN",
+      "manual_fields": {
+        "airport": "ENRM",
+        "runway": null,
+        "navaid_id": "RVK",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "LFMM_F0739/23",
+      "category": "navigation",
+      "raw_text": "A) LFKS E)TACAN SZA CH87X U/S :\r\nMAINTENANCE DO NOT USE - POSSIBLE FALSE INDICATION.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LFKS",
+        "runway": null,
+        "navaid_id": "SZA",
+        "navaid_type": "TACAN"
+      }
+    },
+    {
+      "id": "LPPC_A1718/23",
+      "category": "navigation",
+      "raw_text": "A) LPPC E)TACAN MOJ/MONTIJO CH37X UNDER FLIGHT CHECK . DELAYS MAY BE \r\nEXPECTED.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LPPC",
+        "runway": null,
+        "navaid_id": "MOJ",
+        "navaid_type": "TACAN"
+      }
+    },
+    {
+      "id": "UNKL_U0533/23",
+      "category": "navigation",
+      "raw_text": "A) UNKL E)YENISEYSK DME ENS 112.30MHZ U/S.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "UNKL",
+        "runway": null,
+        "navaid_id": "ENS",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "KZDC_A0767/23",
+      "category": "navigation",
+      "raw_text": "A) KDCA E)DCA NAV VOR/DME U/S\r\n\n)\nNNNN",
+      "manual_fields": {
+        "airport": "KDCA",
+        "runway": null,
+        "navaid_id": "DCA",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "EBBU_A1872/23",
+      "category": "navigation",
+      "raw_text": "A) EBLG E)LIEGE DVOR/DME LGE FREQ 115.450MHZ/CH101Y U/S DUE TO MAINT\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EBLG",
+        "runway": null,
+        "navaid_id": "LGE",
+        "navaid_type": "DVOR/DME"
+      }
+    },
+    {
+      "id": "RKRR_C1520/23",
+      "category": "navigation",
+      "raw_text": "A) RKBN E)TACAN NPT CH51 U/S DUE TO MAINT\n)\nNNNN",
+      "manual_fields": {
+        "airport": "RKBN",
+        "runway": null,
+        "navaid_id": "NPT",
+        "navaid_type": "TACAN"
+      }
+    },
+    {
+      "id": "LFEE_F0737/23",
+      "category": "navigation",
+      "raw_text": "A) LFEE E)DME RLP CH120X HORS SERVICE - DO NOT USE, POSSIBLE FALSE INDICATIONS.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LFEE",
+        "runway": null,
+        "navaid_id": "RLP",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "LECB_E2113/23",
+      "category": "navigation",
+      "raw_text": "A) LEPA E)DVOR CDP 112.900MHZ U/S. NOT USABLE. FALSE INDICATIONS\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LEPA",
+        "runway": null,
+        "navaid_id": "CDP",
+        "navaid_type": "DVOR"
+      }
+    },
+    {
+      "id": "LECM_E2112/23",
+      "category": "navigation",
+      "raw_text": "A) LEMD E)DVOR/DME TLD FREQ 113.200 MHZ CH 79X ON TEST, NOT USABLE DUE TO \r\nPOSSIBLE FALSE SIGNAL INDICATIONS\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LEMD",
+        "runway": null,
+        "navaid_id": "TLD",
+        "navaid_type": "DVOR/DME"
+      }
+    },
+    {
+      "id": "LECM_E2108/23",
+      "category": "navigation",
+      "raw_text": "A) LECM E)DME VTB CH74X ON TEST. NOT USABLE. FALSE INDICATIONS\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LECM",
+        "runway": null,
+        "navaid_id": "VTB",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "LECM_E2107/23",
+      "category": "navigation",
+      "raw_text": "A) LEMD E)DME NVS CH96Y U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LEMD",
+        "runway": null,
+        "navaid_id": "NVS",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "EGTT_U2889/23",
+      "category": "navigation",
+      "raw_text": "A) EGDM E)TACAN BDN/BOSCOMBE DOWN 108.2MHZ CHAN 19X U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EGDM",
+        "runway": null,
+        "navaid_id": "BDN",
+        "navaid_type": "TACAN"
+      }
+    },
+    {
+      "id": "UNNT_A2173/23",
+      "category": "navigation",
+      "raw_text": "A) UNBB E)BARNAUL/MIKHAYLOVKA VORDME BAN 111.8MHZ U/S DUE TO MAINT.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "UNBB",
+        "runway": null,
+        "navaid_id": "BAN",
+        "navaid_type": "VORDME"
+      }
+    },
+    {
+      "id": "ZHWH_C1851/23",
+      "category": "navigation",
+      "raw_text": "A) ZHWH E)浠水VOR/DME 'XSH '115.4MHZ/CH101X 不提供使用, 因维护.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZHWH",
+        "runway": null,
+        "navaid_id": "XSH",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "LFFF_F0733/23",
+      "category": "navigation",
+      "raw_text": "A) LFOE E)VORTAC EVX CH71X : TACAN PART U/S DUE TO MAINTENANCE\r\nDO NOT USE, POSSIBLE FALSE INDICATION.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LFOE",
+        "runway": null,
+        "navaid_id": "EVX",
+        "navaid_type": "TACAN"
+      }
+    },
+    {
+      "id": "LFRR_F0732/23",
+      "category": "navigation",
+      "raw_text": "A) LFRH E)TACAN LOR CH105X 115.800MHZ U/S DUE TO MAINT : DO NOT USE BECAUSE\r\n \r\nPOSSIBLE FALSE INDICATIONS.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LFRH",
+        "runway": null,
+        "navaid_id": "LOR",
+        "navaid_type": "TACAN"
+      }
+    },
+    {
+      "id": "KZLA_A0347/23",
+      "category": "navigation",
+      "raw_text": "A) KPSP E)PSP NAV VOR U/S\r\n\n)\nNNNN",
+      "manual_fields": {
+        "airport": "KPSP",
+        "runway": null,
+        "navaid_id": "PSP",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "LECM_E2188/23",
+      "category": "navigation",
+      "raw_text": "A) LECM E)DVOR BLN FREQ 116.200MHZ U/S. FALSE INDICATIONS POSSIBLE\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LECM",
+        "runway": null,
+        "navaid_id": "BLN",
+        "navaid_type": "DVOR"
+      }
+    },
+    {
+      "id": "SBRE_I0291/23",
+      "category": "navigation",
+      "raw_text": "A) SBRE E)VOR/DME NTL 11430MHZ/CH90X U/S DUE TO MAINT SER\n)\nNNNN",
+      "manual_fields": {
+        "airport": "SBRE",
+        "runway": null,
+        "navaid_id": "NTL",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "LFRR_F0755/23",
+      "category": "navigation",
+      "raw_text": "A) LFRK E)VOR CAN 114.45MHZ U/S DUE TO MAINT: DO NOT USE, POSSIBLE FALSE \r\nINDICATIONS.\r\nDME CAN REMAINS AVBL.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LFRK",
+        "runway": null,
+        "navaid_id": "CAN",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "ZSHA_C2618/23",
+      "category": "navigation",
+      "raw_text": "A) ZSJD E)景德镇VOR/DME 'JDZ' 117.7MHZ/CH124X 不工作, \r\n因故障.\r\n \n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZSJD",
+        "runway": null,
+        "navaid_id": "JDZ",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "ZSHA_C2622/23",
+      "category": "navigation",
+      "raw_text": "A) ZSSR E)上饶 VOR/DME 'SHR' 114.0MHZ/CH87X 不提供使\r\n用, 因维护.\r\n \n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZSSR",
+        "runway": null,
+        "navaid_id": "SHR",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "SBRE_I0292/23",
+      "category": "navigation",
+      "raw_text": "A) SBRE E)VOR/DME NTL 114.30MHZ/CH90X U/S DUE TO MAINT SER\n)\nNNNN",
+      "manual_fields": {
+        "airport": "SBRE",
+        "runway": null,
+        "navaid_id": "NTL",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "ZLHW_C1662/23",
+      "category": "navigation",
+      "raw_text": "A) ZLHW E)磴口 VOR/DME 'DKO' 113.5MHZ/CH82X  不提供使用, 因换季维护.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZLHW",
+        "runway": null,
+        "navaid_id": "DKO",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "CZVR_F1136/23",
+      "category": "navigation",
+      "raw_text": "A) CYXS E)PRINCE GEORGE VOR/DME YXS 112.3MHZ/CH70X U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "CYXS",
+        "runway": null,
+        "navaid_id": "YXS",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "ZSHA_C2624/23",
+      "category": "navigation",
+      "raw_text": "A) ZSNB E)庵东VOR/DME 'AND' 114.8MHZ/CH95X 不提供使用, 因维护.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZSNB",
+        "runway": null,
+        "navaid_id": "AND",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "WBFC_D0407/23",
+      "category": "navigation",
+      "raw_text": "A) WBKK E)VOR/DME VJN 113.1MHZ ON CLBR\n)\nNNNN",
+      "manual_fields": {
+        "airport": "WBKK",
+        "runway": null,
+        "navaid_id": "VJN",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "ZSHA_C2643/23",
+      "category": "navigation",
+      "raw_text": "A) ZSWH E)威海VOR/DME 'WEH' 115.8MHZ/CH105X 仅供测试, 不可使用, 因校飞.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZSWH",
+        "runway": null,
+        "navaid_id": "WEH",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "PAZA_A4215/23",
+      "category": "navigation",
+      "raw_text": "A) PAJN E)SSR NAV VOR U/S\r\n\n)\nNNNN",
+      "manual_fields": {
+        "airport": "PAJN",
+        "runway": null,
+        "navaid_id": "SSR",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "EDMM_A2082/23",
+      "category": "navigation",
+      "raw_text": "A) EDDM E)KEMPTEN DVOR/DME KPT 108.40MHZ/CH21X ON MAINT. DO NOT USE, FALSE INDICATIONS POSS.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EDDM",
+        "runway": null,
+        "navaid_id": "KPT",
+        "navaid_type": "DVOR/DME"
+      }
+    },
+    {
+      "id": "KZNY_A1926/23",
+      "category": "navigation",
+      "raw_text": "A) KLGA E)/LGA/ NAV DME U/S\r\n\n)\nNNNN",
+      "manual_fields": {
+        "airport": "KLGA",
+        "runway": null,
+        "navaid_id": "LGA",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "CZVR_F1086/23",
+      "category": "navigation",
+      "raw_text": "A) CYZP E)SANDSPIT DME YZP 114.1MHZ/CH88X U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "CYZP",
+        "runway": null,
+        "navaid_id": "YZP",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "LECM_E2187/23",
+      "category": "navigation",
+      "raw_text": "A) LERJ E)DVOR LPA FREQ 115.450MHZ ON TEST. FALSE INDICATIONS POSSIBLE\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LERJ",
+        "runway": null,
+        "navaid_id": "LPA",
+        "navaid_type": "DVOR"
+      }
+    },
+    {
+      "id": "LECM_E2186/23",
+      "category": "navigation",
+      "raw_text": "A) LERJ E)DME LPA CH101Y ON TEST. DO NOT USE\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LERJ",
+        "runway": null,
+        "navaid_id": "LPA",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "LECM_E2185/23",
+      "category": "navigation",
+      "raw_text": "A) LEHC E)DME HUE CH92Y ON TEST. FALSE INDICATIONS \n)\nNNNN",
+      "manual_fields": {
+        "airport": "LEHC",
+        "runway": null,
+        "navaid_id": "HUE",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "ZGZU_C1892/23",
+      "category": "navigation",
+      "raw_text": "A) ZGZU E)临澧VOR/DME 'LIN' 117.5MHZ/CH122X 不提供使用, 因校飞.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZGZU",
+        "runway": null,
+        "navaid_id": "LIN",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "LECM_E2184/23",
+      "category": "navigation",
+      "raw_text": "A) LEMO E)TACAN MRN CH100X U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LEMO",
+        "runway": null,
+        "navaid_id": "MRN",
+        "navaid_type": "TACAN"
+      }
+    },
+    {
+      "id": "EBBU_A1942/23",
+      "category": "navigation",
+      "raw_text": "A) EBBU E)AFFLIGEM DVOR/DME AFI FREQ 114.900MHZ/CH96X U/S DUE TO MAINT\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EBBU",
+        "runway": null,
+        "navaid_id": "AFI",
+        "navaid_type": "DVOR/DME"
+      }
+    },
+    {
+      "id": "KZOA_A0663/23",
+      "category": "navigation",
+      "raw_text": "A) KSMF E)/ILA/ NAV VOR U/S\r\n\n)\nNNNN",
+      "manual_fields": {
+        "airport": "KSMF",
+        "runway": null,
+        "navaid_id": "ILA",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "KZAU_A1076/23",
+      "category": "navigation",
+      "raw_text": "A) KPIA E)/PIA/ NAV VOR U/S\r\n\n)\nNNNN",
+      "manual_fields": {
+        "airport": "KPIA",
+        "runway": null,
+        "navaid_id": "PIA",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "ZSHA_C2606/23",
+      "category": "navigation",
+      "raw_text": "A) ZSSS E)虹桥 VOR/DME 'SHA' 117.2MHZ/CH119X 仅供测试, 不提供使用.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZSSS",
+        "runway": null,
+        "navaid_id": "SHA",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "OIIX_A1517/23",
+      "category": "navigation",
+      "raw_text": "A) OIBB E)DVOR/DME BUZ FREQ 117.450 MHZ CH 121Y NOT OPR DUE TO PWR \n)\nNNNN",
+      "manual_fields": {
+        "airport": "OIBB",
+        "runway": null,
+        "navaid_id": "BUZ",
+        "navaid_type": "DVOR/DME"
+      }
+    },
+    {
+      "id": "ZPKM_C2337/23",
+      "category": "navigation",
+      "raw_text": "A) ZUWL E)武隆VOR/DME 'CWL' 115.65MHZ/CH103Y 不提供使\r\n用, 因校飞.\r\n \n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZUWL",
+        "runway": null,
+        "navaid_id": "CWL",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "EDMM_C1433/23",
+      "category": "navigation",
+      "raw_text": "A) EDMA E)KEMPTEN DVOR/DME KPT 108.40MHZ/CH21X ON MAINT. DO NOT USE, FALSE \r\nINDICATIONS POSS.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EDMA",
+        "runway": null,
+        "navaid_id": "KPT",
+        "navaid_type": "DVOR/DME"
+      }
+    },
+    {
+      "id": "WIIF_B0857/23",
+      "category": "navigation",
+      "raw_text": "A) WICC E)VOR/DME BND FREQ 117.0MHZ/CH-117X,VOR PART U/S DUE TO MAINT\n)\nNNNN",
+      "manual_fields": {
+        "airport": "WICC",
+        "runway": null,
+        "navaid_id": "BND",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "URRV_A2254/23",
+      "category": "navigation",
+      "raw_text": "A) URSS E)DVORDME ADL 112.7 MHZ U/S DUE TO MAINT.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "URSS",
+        "runway": null,
+        "navaid_id": "ADL",
+        "navaid_type": "DVORDME"
+      }
+    },
+    {
+      "id": "YMMM_F1554/23",
+      "category": "navigation",
+      "raw_text": "A) YPCC E)VOR 'CC' 114.1 UNSERVICEABLE\n)\nNNNN",
+      "manual_fields": {
+        "airport": "YPCC",
+        "runway": null,
+        "navaid_id": "CC",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "ZYSH_C0592/23",
+      "category": "navigation",
+      "raw_text": "A) ZYSH E)汪清 VOR/DME 'WQG'112.1MHZ/CH58X 不工作, 因设备定检 .\n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZYSH",
+        "runway": null,
+        "navaid_id": "WQG",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "ZWUQ_C1185/23",
+      "category": "navigation",
+      "raw_text": "A) ZWWW E)阜康VOR/DME 'FKG' 116.3MHZ/CH110X 不提供服务, 因维护.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZWWW",
+        "runway": null,
+        "navaid_id": "FKG",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "LFEE_F0757/23",
+      "category": "navigation",
+      "raw_text": "A) LFEE E)VOR 'LUL' 117.100MHZ U/S: DO NOT USE, POSSIBLE FALSE  INDICATIONS.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LFEE",
+        "runway": null,
+        "navaid_id": "LUL",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "LFRR_F0758/23",
+      "category": "navigation",
+      "raw_text": "A) LFRS E)VOR-DME 'NTS' 115.500MHZ, VOR PART U/S DUE TO MAINT: DO NOT USE, \r\nPOSSIBLE  FALSE INDICATIONS.\r\n- IF WEATHER CONDITIONS REQUIRE THE USE OF RWY 21, THE VOR WILL BE \r\nPUT BACK INTO SERVICE.\r\n- ACTUAL VOR UNAVAILABILITY INDICATED BY ATIS.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LFRS",
+        "runway": null,
+        "navaid_id": "NTS",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "NZZO_P0160/23",
+      "category": "navigation",
+      "raw_text": "A) NCRG E)113.5 MHZ 'RG' VOR/DME WITHDRAWN MAINT/FLTCK\n)\nNNNN",
+      "manual_fields": {
+        "airport": "NCRG",
+        "runway": null,
+        "navaid_id": "RG",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "ZYSH_C1712/23",
+      "category": "navigation",
+      "raw_text": "A) ZBLA E)海拉尔 VOR/DME 'HLD'115.1MHZ/CH98X 不提供使用, 因维护.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZBLA",
+        "runway": null,
+        "navaid_id": "HLD",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "ZPKM_C2375/23",
+      "category": "navigation",
+      "raw_text": "A) ZUDR E)东定日VOR/DME 'DRD' 117.1MHZ/CH118X 不提供\r\n使用, 因校飞.\r\n \n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZUDR",
+        "runway": null,
+        "navaid_id": "DRD",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "ZPKM_C2376/23",
+      "category": "navigation",
+      "raw_text": "A) ZUDR E)西定日VOR/DME 'XMR' 117.5MHZ/CH122X 不提供\r\n使用, 因校飞.\r\n \n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZUDR",
+        "runway": null,
+        "navaid_id": "XMR",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "LFBB_F0759/23",
+      "category": "navigation",
+      "raw_text": "A) LFBT E)VOR/DME TBO 113.900MHZ/CH86X U/S DUE TO MAINTENANCE : DO NOT USE,\r\n \r\nPOSSIBLE FALSE INDICATIONS.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LFBT",
+        "runway": null,
+        "navaid_id": "TBO",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "LFBB_F0760/23",
+      "category": "navigation",
+      "raw_text": "A) LFBD E)VOR/DME TBO 113.900MHZ/CH86X, VOR PART U/S DUE TO MAINTENANCE : \r\nDO NOT USE, POSSIBLE FALSE INDICATIONS.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LFBD",
+        "runway": null,
+        "navaid_id": "TBO",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "ZBPE_C1713/23",
+      "category": "navigation",
+      "raw_text": "A) ZBPE E)大王庄VOR/DME 'VYK' 112.7MHZ/CH74X 不提供使用, 因设备维护.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZBPE",
+        "runway": null,
+        "navaid_id": "VYK",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "URRV_U0543/23",
+      "category": "navigation",
+      "raw_text": "A) URRV E)SOCHI DVORDME ADL 112.7 MHZ U/S.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "URRV",
+        "runway": null,
+        "navaid_id": "ADL",
+        "navaid_type": "DVORDME"
+      }
+    },
+    {
+      "id": "YMMM_F1555/23",
+      "category": "navigation",
+      "raw_text": "A) YPCC E)VOR/DME 'CC' 114.1/88X ON TEST, DO NOT USE\r\nFALSE INDICATIONS POSSIBLE\n)\nNNNN",
+      "manual_fields": {
+        "airport": "YPCC",
+        "runway": null,
+        "navaid_id": "CC",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "ZBPE_C1717/23",
+      "category": "navigation",
+      "raw_text": "A) ZBXH E)锡林VOR/DME 'HOT' 114.3MHZ/CH90X 不工作, 因维护.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZBXH",
+        "runway": null,
+        "navaid_id": "HOT",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "ZPKM_C2377/23",
+      "category": "navigation",
+      "raw_text": "A) ZUWL E)武隆VOR/DME 'CWL' 115.65MHZ/CH103Y 不提供使\r\n用，因校飞.\r\n \n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZUWL",
+        "runway": null,
+        "navaid_id": "CWL",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "EDWW_A2095/23",
+      "category": "navigation",
+      "raw_text": "A) EDDB E)FUERSTENWALDE VOR/DME FWE 113.30MHZ/CH80X, VOR PART OUT OF SERVICE.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EDDB",
+        "runway": null,
+        "navaid_id": "FWE",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "KZMA_A1194/23",
+      "category": "navigation",
+      "raw_text": "A) KMIA E)DHP NAV TACAN U/S\r\n\n)\nNNNN",
+      "manual_fields": {
+        "airport": "KMIA",
+        "runway": null,
+        "navaid_id": "DHP",
+        "navaid_type": "TACAN"
+      }
+    },
+    {
+      "id": "WMFC_A1466/23",
+      "category": "navigation",
+      "raw_text": "A) WMKM E)DVOR DME VMK 117.4MHZ CH121X U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "WMKM",
+        "runway": null,
+        "navaid_id": "VMK",
+        "navaid_type": "DVOR"
+      }
+    },
+    {
+      "id": "YBBB_N1417/23",
+      "category": "navigation",
+      "raw_text": "A) YBWP E)VOR/DME 'WP' 112.8/75X U/S DUE MAINT\r\nEXC ON 30MIN PN FOR OPR RQMNTS\n)\nNNNN",
+      "manual_fields": {
+        "airport": "YBWP",
+        "runway": null,
+        "navaid_id": "WP",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "KZSE_A0488/23",
+      "category": "navigation",
+      "raw_text": "A) KMWH E)/MWH/ VOR U/S\r\n\n)\nNNNN",
+      "manual_fields": {
+        "airport": "KMWH",
+        "runway": null,
+        "navaid_id": "MWH",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "ZPKM_C2384/23",
+      "category": "navigation",
+      "raw_text": "A) ZUUU E)五凤溪VOR/DME 'WFX' 117.1MHZ/CH118X 不提供使用, 因维护.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZUUU",
+        "runway": null,
+        "navaid_id": "WFX",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "ZSHA_C2678/23",
+      "category": "navigation",
+      "raw_text": "A) ZSCN E)昌北VOR/DME 'NCH' 115.1MHZ/CH98X 不提供使用, 因维护.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZSCN",
+        "runway": null,
+        "navaid_id": "NCH",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "VIDF_A0867/23",
+      "category": "navigation",
+      "raw_text": "A) VIJP E)DVOR/DME JJP-112.900MHZ/CH-76X NOT AVBL DUE FLT CLBR.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "VIJP",
+        "runway": null,
+        "navaid_id": "JJP",
+        "navaid_type": "DVOR/DME"
+      }
+    },
+    {
+      "id": "ZPKM_C2393/23",
+      "category": "navigation",
+      "raw_text": "A) ZUWL E)武隆VOR/DME'CWL'115.65MHZ/CH103Y 不提供使用\r\n，因校飞.\r\n \n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZUWL",
+        "runway": null,
+        "navaid_id": "CWL",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "LPPO_A1667/23",
+      "category": "navigation",
+      "raw_text": "A) LPPO E)VOR/DME VAP FREQ 113.000MHZ/CH77X DME PART U/S.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LPPO",
+        "runway": null,
+        "navaid_id": "VAP",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "ESAA_B1515/23",
+      "category": "navigation",
+      "raw_text": "A) ESNX E)DME ARV/ARVIDSJAUR CH30Y U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "ESNX",
+        "runway": null,
+        "navaid_id": "ARV",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "ZPKM_C2256/23",
+      "category": "navigation",
+      "raw_text": "A) ZUDA E)金垭VOR/DME 'DJY' 115.0MHZ/CH97X不提供使用,\n 因校飞.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZUDA",
+        "runway": null,
+        "navaid_id": "DJY",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "LFFF_F0731/23",
+      "category": "navigation",
+      "raw_text": "A) LFAB E)VOR DPE 115.80MHZ U/S. POSSIBLE FALSE INDICATION, DO NOT USE.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LFAB",
+        "runway": null,
+        "navaid_id": "DPE",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "KZTL_A2582/23",
+      "category": "navigation",
+      "raw_text": "A) KCLT E)CLT NAV VOR/DME U/S\r\n\n)\nNNNN",
+      "manual_fields": {
+        "airport": "KCLT",
+        "runway": null,
+        "navaid_id": "CLT",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "UUWV_U0525/23",
+      "category": "navigation",
+      "raw_text": "A) UUWV E)SKURATOVO DME KU 115.2 MHZ U/S.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "UUWV",
+        "runway": null,
+        "navaid_id": "KU",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "ZWUQ_C1182/23",
+      "category": "navigation",
+      "raw_text": "A) ZWUQ E)奇台VOR/DME 'QTV' 112.1MHZ/CH58X 不提供服务, 因紧急停机维护.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZWUQ",
+        "runway": null,
+        "navaid_id": "QTV",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "EGTT_U2880/23",
+      "category": "navigation",
+      "raw_text": "A) EGDM E)TACAN BDN 108.2MHZ CHAN 19X U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EGDM",
+        "runway": null,
+        "navaid_id": "BDN",
+        "navaid_type": "TACAN"
+      }
+    },
+    {
+      "id": "CZQX_H1171/23",
+      "category": "navigation",
+      "raw_text": "A) CYYR E)GOOSE VOR YYR 117.3MHZ U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "CYYR",
+        "runway": null,
+        "navaid_id": "YYR",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "YBBB_N1375/23",
+      "category": "navigation",
+      "raw_text": "A) YPDN E)TACAN 'DAR' (41X) U/S DUE MAINT\r\nAVBL WITH 30 MIN PN FOR OP RQMTS\n)\nNNNN",
+      "manual_fields": {
+        "airport": "YPDN",
+        "runway": null,
+        "navaid_id": "DAR",
+        "navaid_type": "TACAN"
+      }
+    },
+    {
+      "id": "OIIX_A1499/23",
+      "category": "navigation",
+      "raw_text": "A) OITT E)DME TBZ CH124X NOT OPR DUE TO PWR. \n)\nNNNN",
+      "manual_fields": {
+        "airport": "OITT",
+        "runway": null,
+        "navaid_id": "TBZ",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "EGTT_U2877/23",
+      "category": "navigation",
+      "raw_text": "A) EGYD E)TACAN CWZ 117.4MHZ CHAN 121X U/S DUE TO MAINT.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EGYD",
+        "runway": null,
+        "navaid_id": "CWZ",
+        "navaid_type": "TACAN"
+      }
+    },
+    {
+      "id": "LIRR_A2978/23",
+      "category": "navigation",
+      "raw_text": "A) LIRF E)FROSINONE DVOR/DME 'FRS' FREQ 115.60MHZ CH 103X ON TEST,\r\nDO NOT USE DUE TO FLTCK IN PROGRESS.\r\nREF AIP AD 2 LIRF 1-11\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LIRF",
+        "runway": null,
+        "navaid_id": "FRS",
+        "navaid_type": "DVOR/DME"
+      }
+    },
+    {
+      "id": "LIRR_A2977/23",
+      "category": "navigation",
+      "raw_text": "A) LIRA E)FROSINONE DVOR/DME 'FRS' FREQ 115.60MHZ CH 103X ON TEST,\r\nDO NOT USE DUE TO FLTCK IN PROGRESS.\r\nREF AIP AD 2 LIRA 1-12\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LIRA",
+        "runway": null,
+        "navaid_id": "FRS",
+        "navaid_type": "DVOR/DME"
+      }
+    },
+    {
+      "id": "LIRR_A2976/23",
+      "category": "navigation",
+      "raw_text": "A) LIRR E)FROSINONE DVOR/DME 'FRS' FREQ 115.60MHZ CH 103X ON TEST,\r\nDO NOT USE DUE TO FLTCK IN PROGRESS.\r\nREF AIP ENR 3.4.2-4\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LIRR",
+        "runway": null,
+        "navaid_id": "FRS",
+        "navaid_type": "DVOR/DME"
+      }
+    },
+    {
+      "id": "EGTT_U2870/23",
+      "category": "navigation",
+      "raw_text": "A) EGYD E)TACAN CWZ FREQ 117.4MHZ CHAN 121X U/S DUE TO MAINT.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EGYD",
+        "runway": null,
+        "navaid_id": "CWZ",
+        "navaid_type": "TACAN"
+      }
+    },
+    {
+      "id": "UHHH_A2257/23",
+      "category": "navigation",
+      "raw_text": "A) UHSS E)YUZHNO-SAKHALINSK/KHOMUTO DVORDME YS 114.9 MHZ: DVOR U/S.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "UHSS",
+        "runway": null,
+        "navaid_id": "YS",
+        "navaid_type": "DVORDME"
+      }
+    },
+    {
+      "id": "UHHH_U0521/23",
+      "category": "navigation",
+      "raw_text": "A) UHHH E)ITURUP VORDME PTR 110.60: VOR NOT AVBL.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "UHHH",
+        "runway": null,
+        "navaid_id": "PTR",
+        "navaid_type": "VORDME"
+      }
+    },
+    {
+      "id": "KZAB_A0329/23",
+      "category": "navigation",
+      "raw_text": "A) KELP E)/ELP/ TACAN U/S\r\n\n)\nNNNN",
+      "manual_fields": {
+        "airport": "KELP",
+        "runway": null,
+        "navaid_id": "ELP",
+        "navaid_type": "TACAN"
+      }
+    },
+    {
+      "id": "KZMA_A1136/23",
+      "category": "navigation",
+      "raw_text": "A) KMIA E)/GTK/ TACAN U/S\r\n\n)\nNNNN",
+      "manual_fields": {
+        "airport": "KMIA",
+        "runway": null,
+        "navaid_id": "GTK",
+        "navaid_type": "TACAN"
+      }
+    },
+    {
+      "id": "ZPKM_C2255/23",
+      "category": "navigation",
+      "raw_text": "A) ZPJH E)西双版纳VOR/DME 'BNN' 116.3MHZ/CH110X 不提\r\n供使用, 因校飞.\r\n \n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZPJH",
+        "runway": null,
+        "navaid_id": "BNN",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "NZZO_P0147/23",
+      "category": "navigation",
+      "raw_text": "A) NFTF E)114.5 MHZ 'TBU' DVOR/DME WITHDRAWN MAINT\n)\nNNNN",
+      "manual_fields": {
+        "airport": "NFTF",
+        "runway": null,
+        "navaid_id": "TBU",
+        "navaid_type": "DVOR/DME"
+      }
+    },
+    {
+      "id": "ZHWH_C1842/23",
+      "category": "navigation",
+      "raw_text": "A) ZHWH E)河口VOR/DME 'HOK '116.0MHZ/CH107X 不提供使用, 因校飞.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZHWH",
+        "runway": null,
+        "navaid_id": "HOK",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "ZHWH_C1843/23",
+      "category": "navigation",
+      "raw_text": "A) ZHHH E)黄陂VOR/DME 'DHP '113.75MHZ/CH84Y 不提供使用, 因校飞.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZHHH",
+        "runway": null,
+        "navaid_id": "DHP",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "RKRR_A0521/23",
+      "category": "navigation",
+      "raw_text": "A) RKNY E)VOR/DME YAG 110.6MHZ/CH43X U/S DUE TO FLTCK\n)\nNNNN",
+      "manual_fields": {
+        "airport": "RKNY",
+        "runway": null,
+        "navaid_id": "YAG",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "ZHWH_C1841/23",
+      "category": "navigation",
+      "raw_text": "A) ZHWH E)天门VOR/DME 'WTM '108.8MHZ/CH25X 不提供使用, 因校飞.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZHWH",
+        "runway": null,
+        "navaid_id": "WTM",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "WIIF_I0024/23",
+      "category": "navigation",
+      "raw_text": "A) YPXM E)VOR/DME 'XMX' 112.4/71X ON TEST, DO NOT USE\r\nFALSE INDICATIONS POSSIBLE\n)\nNNNN",
+      "manual_fields": {
+        "airport": "YPXM",
+        "runway": null,
+        "navaid_id": "XMX",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "YMMM_F1557/23",
+      "category": "navigation",
+      "raw_text": "A) YESP E)VOR 'ESP' 114.2 UNSERVICEABLE\n)\nNNNN",
+      "manual_fields": {
+        "airport": "YESP",
+        "runway": null,
+        "navaid_id": "ESP",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "YMMM_F1556/23",
+      "category": "navigation",
+      "raw_text": "A) YESP E)DME 'ESP' 114.2/89X UNSERVICEABLE\n)\nNNNN",
+      "manual_fields": {
+        "airport": "YESP",
+        "runway": null,
+        "navaid_id": "ESP",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "LECB_E1931/23",
+      "category": "navigation",
+      "raw_text": "A) LEBL E)DVOR SLL 112 MHZ U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LEBL",
+        "runway": null,
+        "navaid_id": "SLL",
+        "navaid_type": "DVOR"
+      }
+    },
+    {
+      "id": "VVHM_A1225/23",
+      "category": "navigation",
+      "raw_text": "A) VVRG E)DVOR/DME 'RGI' 115.1MHZ/CH98X SHUTDOWN FOR MAINT.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "VVRG",
+        "runway": null,
+        "navaid_id": "RGI",
+        "navaid_type": "DVOR/DME"
+      }
+    },
+    {
+      "id": "KZDV_A3349/23",
+      "category": "navigation",
+      "raw_text": "A) KDEN E)/FQF/ NAV TACAN U/S\r\n\n)\nNNNN",
+      "manual_fields": {
+        "airport": "KDEN",
+        "runway": null,
+        "navaid_id": "FQF",
+        "navaid_type": "TACAN"
+      }
+    },
+    {
+      "id": "LECM_E1938/23",
+      "category": "navigation",
+      "raw_text": "A) LEGT E)DVOR/DME VGE 112.050 MHZ/CH57Y U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LEGT",
+        "runway": null,
+        "navaid_id": "VGE",
+        "navaid_type": "DVOR/DME"
+      }
+    },
+    {
+      "id": "LECM_E1937/23",
+      "category": "navigation",
+      "raw_text": "A) LEGT E)TACAN U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LEGT",
+        "runway": null,
+        "navaid_id": null,
+        "navaid_type": "TACAN"
+      }
+    },
+    {
+      "id": "EPWW_H0604/23",
+      "category": "navigation",
+      "raw_text": "A) EPRA E)DVOR/DME RDO FREQ 113.850MHZ/CH85Y U/S DUE TO MAINT.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EPRA",
+        "runway": null,
+        "navaid_id": "RDO",
+        "navaid_type": "DVOR/DME"
+      }
+    },
+    {
+      "id": "ZSHA_C2189/23",
+      "category": "navigation",
+      "raw_text": "A) ZSQD E)薛家岛VOR/DME 'XDX' 110.4MHZ/CH41X, 不可使用, 因校飞.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZSQD",
+        "runway": null,
+        "navaid_id": "XDX",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "KZDV_A3294/23",
+      "category": "navigation",
+      "raw_text": "A) KDEN E)/FQF/ TACAN AZM U/S\r\n\n)\nNNNN",
+      "manual_fields": {
+        "airport": "KDEN",
+        "runway": null,
+        "navaid_id": "FQF",
+        "navaid_type": "TACAN"
+      }
+    },
+    {
+      "id": "ZSHA_C2188/23",
+      "category": "navigation",
+      "raw_text": "A) ZSNB E)宁波 VOR/DME 'NGB' 116.3MHZ/CH110X 不提供使用, 因校飞.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZSNB",
+        "runway": null,
+        "navaid_id": "NGB",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "VVHM_A1199/23",
+      "category": "navigation",
+      "raw_text": "A) VVPQ E)DVOR/DME 'PQU' 113MHZ/CH77X SHUTDOWN FOR MAINT.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "VVPQ",
+        "runway": null,
+        "navaid_id": "PQU",
+        "navaid_type": "DVOR/DME"
+      }
+    },
+    {
+      "id": "VIDF_A0719/23",
+      "category": "navigation",
+      "raw_text": "A) VILK E)DVOR LKN 117.400MHZ NOT AVBL DUE TECR.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "VILK",
+        "runway": null,
+        "navaid_id": "LKN",
+        "navaid_type": "DVOR"
+      }
+    },
+    {
+      "id": "VVHN_A1195/23",
+      "category": "navigation",
+      "raw_text": "A) VVTX E)DVOR/DME 'THX' 114.8MHZ/CH95X SHUTDOWN FOR MAINT.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "VVTX",
+        "runway": null,
+        "navaid_id": "THX",
+        "navaid_type": "DVOR/DME"
+      }
+    },
+    {
+      "id": "LIRR_B2220/23",
+      "category": "navigation",
+      "raw_text": "A) LICR E)CATANIA VOR/DME 'CTF' FREQ 116.25MHZ CH 109Y AVAILABLE AS FLW:\n- DME OPR\n- VOR UNSERVICEABLE DUE TO MAINT, DO NOT USE FOR OPR PURPOSE\nREF AIP AD 2 LICR 1-8\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LICR",
+        "runway": null,
+        "navaid_id": "CTF",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "LIRR_A2772/23",
+      "category": "navigation",
+      "raw_text": "A) LICC E)CATANIA VOR/DME 'CTF' FREQ 116.25MHZ CH 109Y AVAILABLE AS FLW:\r\n- DME OPR\r\n- VOR UNSERVICEABLE DUE TO MAINT, DO NOT USE FOR OPR PURPOSE\r\nREF AIP AD 2 LICC 1-9\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LICC",
+        "runway": null,
+        "navaid_id": "CTF",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "ZYSH_C0618/23",
+      "category": "navigation",
+      "raw_text": "A) ZYCH E)长海VOR/DME 'CHI' 116.8MHZ/CH115X 不提供使\r\n用，因设备换季.\r\n \n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZYCH",
+        "runway": null,
+        "navaid_id": "CHI",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "ZPKM_C2017/23",
+      "category": "navigation",
+      "raw_text": "A) ZUCK E)静观VOR 'CJG' 110.85MHZ 不提供使用, 因设备故障.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZUCK",
+        "runway": null,
+        "navaid_id": "CJG",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "ZPKM_C2015/23",
+      "category": "navigation",
+      "raw_text": "A) ZUCK E)静观VOR 'CJG' 110.85MHZ/CH45Y  不提供使用, \r\n因设备故障.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZUCK",
+        "runway": null,
+        "navaid_id": "CJG",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "LFBB_F0686/23",
+      "category": "navigation",
+      "raw_text": "A) LFBG E)TACAN CGC 116.200MHZ/CH109X U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LFBG",
+        "runway": null,
+        "navaid_id": "CGC",
+        "navaid_type": "TACAN"
+      }
+    },
+    {
+      "id": "EFIN_A1072/23",
+      "category": "navigation",
+      "raw_text": "A) EFIN E)DME TP 110.100MHZ U/S DUE TO MAINT, DO NOT USE.\r\nFALSE INDICATIONS POSSIBLE\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EFIN",
+        "runway": null,
+        "navaid_id": "TP",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "LECB_E1927/23",
+      "category": "navigation",
+      "raw_text": "A) LEBL E)DME SLL CH57X ON TEST DUE TO CLBR FLT. FALSE INDICATIONS. \r\nRADAR ASSISTANCE WILL BE PROVIDED\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LEBL",
+        "runway": null,
+        "navaid_id": "SLL",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "GCCC_E1926/23",
+      "category": "navigation",
+      "raw_text": "A) GCRR E)DVOR LZR 115.200MHZ U/S. FALSE INDICATIONS\n)\nNNNN",
+      "manual_fields": {
+        "airport": "GCRR",
+        "runway": null,
+        "navaid_id": "LZR",
+        "navaid_type": "DVOR"
+      }
+    },
+    {
+      "id": "RPHI_B1334/23",
+      "category": "navigation",
+      "raw_text": "A) RPVB E)DVOR/DME BCD 115.3MHZ/CH100X U/S DUE LIGHTNING STRIKE.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "RPVB",
+        "runway": null,
+        "navaid_id": "BCD",
+        "navaid_type": "DVOR/DME"
+      }
+    },
+    {
+      "id": "LECB_E1925/23",
+      "category": "navigation",
+      "raw_text": "A) LEBL E)DVOR SLL 112.000MHZ ON TEST DUE TO CLBR FLT. FALSE INDICATIONS. \r\nRADAR ASSISTANCE WILL BE PROVIDED\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LEBL",
+        "runway": null,
+        "navaid_id": "SLL",
+        "navaid_type": "DVOR"
+      }
+    },
+    {
+      "id": "EDWW_A1844/23",
+      "category": "navigation",
+      "raw_text": "A) EDDV E)HANNOVER DME HBD 116.90MHZ/CH116X ON TEST. \r\nDO NOT USE, FALSE INDICATIONS POSS.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EDDV",
+        "runway": null,
+        "navaid_id": "HBD",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "EPWW_E1234/23",
+      "category": "navigation",
+      "raw_text": "A) EPBY E)DVOR/DME BYZ FREQ 112.7MHZ/CH74X U/S DUE TO MAINT.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EPBY",
+        "runway": null,
+        "navaid_id": "BYZ",
+        "navaid_type": "DVOR/DME"
+      }
+    },
+    {
+      "id": "RKRR_A0475/23",
+      "category": "navigation",
+      "raw_text": "A) RKTN E)VOR/DME DOC 116.5MHZ/CH112X U/S DUE TO INSPECTION\n)\nNNNN",
+      "manual_fields": {
+        "airport": "RKTN",
+        "runway": null,
+        "navaid_id": "DOC",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "LECM_E1923/23",
+      "category": "navigation",
+      "raw_text": "A) LEMG E)DVOR MLG 113.550MHZ U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LEMG",
+        "runway": null,
+        "navaid_id": "MLG",
+        "navaid_type": "DVOR"
+      }
+    },
+    {
+      "id": "LGGG_A1318/23",
+      "category": "navigation",
+      "raw_text": "A) LGAV E)ATHINAI VOR/DME SPA 117.500MHZ/CH122X, VOR PART U/S DUE TO WIP.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LGAV",
+        "runway": null,
+        "navaid_id": "SPA",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "EETT_A0874/23",
+      "category": "navigation",
+      "raw_text": "A) EEKE E)DME KRS CH 71X U/S DUE TO MAINTENANCE\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EEKE",
+        "runway": null,
+        "navaid_id": "KRS",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "EFIN_B0786/23",
+      "category": "navigation",
+      "raw_text": "A) EFIN E)DME IV 109.900MHZ U/S DUE TO MAINT, DO NOT USE. \r\nFALSE INDICATIONS POSSIBLE\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EFIN",
+        "runway": null,
+        "navaid_id": "IV",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "ZSHA_C2266/23",
+      "category": "navigation",
+      "raw_text": "A) ZSPD E)书院VOR/DME 'XSY' 112.7MHZ/CH74X 仅供测试, 不可使用, 因校飞.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZSPD",
+        "runway": null,
+        "navaid_id": "XSY",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "LECB_E1951/23",
+      "category": "navigation",
+      "raw_text": "A) LEAL E)DME ALT CH85X U/S. RADAR ASSISTANCE WILL BE\r\nPROVIDED IF REQUIRED. FALSE INDICATIONS\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LEAL",
+        "runway": null,
+        "navaid_id": "ALT",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "LECB_E1946/23",
+      "category": "navigation",
+      "raw_text": "A) LEBL E)DVOR SLL 112.000MHZ U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LEBL",
+        "runway": null,
+        "navaid_id": "SLL",
+        "navaid_type": "DVOR"
+      }
+    },
+    {
+      "id": "EISN_B0421/23",
+      "category": "navigation",
+      "raw_text": "A) EICK E)CORK DME CRK CH93X OUT OF SERVICE\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EICK",
+        "runway": null,
+        "navaid_id": "CRK",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "EISN_B0420/23",
+      "category": "navigation",
+      "raw_text": "A) EICK E)CORK DVOR CRK FREQ 114.6 MHZ OUT OF SERVICE\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EICK",
+        "runway": null,
+        "navaid_id": "CRK",
+        "navaid_type": "DVOR"
+      }
+    },
+    {
+      "id": "LECM_E1945/23",
+      "category": "navigation",
+      "raw_text": "A) LEZL E)DVOR SVL 113.700MHZ ON TEST DUE TO FLIGHT CHECK.\r\nFALSE INDICATIONS POSSIBLE\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LEZL",
+        "runway": null,
+        "navaid_id": "SVL",
+        "navaid_type": "DVOR"
+      }
+    },
+    {
+      "id": "ZHWH_C1689/23",
+      "category": "navigation",
+      "raw_text": "A) ZHHH E)荷苞湖VOR/DME 'DHB' 114.45MHZ/CH91Y 不提供使用, 因校飞.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZHHH",
+        "runway": null,
+        "navaid_id": "DHB",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "LFFF_F0695/23",
+      "category": "navigation",
+      "raw_text": "A) LFQQ E)VOR/DME LEQ 109.00MHZ/CH27X U/S (DUE TO MOWING) :\nDO NOT USE BECAUSE POSSIBLE FALSE INDICATIONS.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LFQQ",
+        "runway": null,
+        "navaid_id": "LEQ",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "EFIN_B0783/23",
+      "category": "navigation",
+      "raw_text": "A) EFIN E)DME KNS 115.800MHZ U/S DUE TO MAINT, DO NOT USE.\r\nFALSE INDICATIONS POSSIBLE\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EFIN",
+        "runway": null,
+        "navaid_id": "KNS",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "EDGG_A1885/23",
+      "category": "navigation",
+      "raw_text": "A) EDDK E)GERMINGHAUSEN DVOR/DME GMH 115.40MHZ/CH101X ON TEST. DO NOT USE, FALSE INDICATIONS POSS.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EDDK",
+        "runway": null,
+        "navaid_id": "GMH",
+        "navaid_type": "DVOR/DME"
+      }
+    },
+    {
+      "id": "EDGG_A1884/23",
+      "category": "navigation",
+      "raw_text": "A) EDDL E)GERMINGHAUSEN DVOR/DME GMH 115.40MHZ/CH101X ON TEST. DO NOT USE, \r\nFALSE INDICATIONS POSS.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EDDL",
+        "runway": null,
+        "navaid_id": "GMH",
+        "navaid_type": "DVOR/DME"
+      }
+    },
+    {
+      "id": "EFIN_B0779/23",
+      "category": "navigation",
+      "raw_text": "A) EFIN E)DME VIL 112.500MHZ U/S DUE TO MAINT, DO NOT USE. \r\nFALSE INDICATIONS POSSIBLE\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EFIN",
+        "runway": null,
+        "navaid_id": "VIL",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "ZSHA_C2149/23",
+      "category": "navigation",
+      "raw_text": "A) ZSHA E)邳县VOR/DME 'DPX' 112.4MHZ/CH71X 关闭, 因停机维护.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZSHA",
+        "runway": null,
+        "navaid_id": "DPX",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "EETT_A0873/23",
+      "category": "navigation",
+      "raw_text": "A) EETN E)DME TLL CH 59X U/S DUE TO MAINTENANCE\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EETN",
+        "runway": null,
+        "navaid_id": "TLL",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "EFIN_B0776/23",
+      "category": "navigation",
+      "raw_text": "A) EFIN E)DME LP 109.900MHZ U/S DUE TO MAINT, DO NOT USE.\r\nFALSE INDICATIONS POSSIBLE\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EFIN",
+        "runway": null,
+        "navaid_id": "LP",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "LKAA_A0308/23",
+      "category": "navigation",
+      "raw_text": "A) LKAA E)VOR/DME VLM 114,300 MHZ (CH 90X) ON TEST - DO NOT USE\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LKAA",
+        "runway": null,
+        "navaid_id": "VLM",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "LECM_E1943/23",
+      "category": "navigation",
+      "raw_text": "A) LEGT E)TACAN VGE CH57Y U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LEGT",
+        "runway": null,
+        "navaid_id": "VGE",
+        "navaid_type": "TACAN"
+      }
+    },
+    {
+      "id": "KZLA_A0696/23",
+      "category": "navigation",
+      "raw_text": "A) KONT E)/RAL/ VOR U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "KONT",
+        "runway": null,
+        "navaid_id": "RAL",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "ZGZU_C1686/23",
+      "category": "navigation",
+      "raw_text": "A) ZGZU E)来宾VOR/DME 'LBN' 113.7MHZ/CH84X 不提供使用, 因维护.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZGZU",
+        "runway": null,
+        "navaid_id": "LBN",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "ZSHA_C2258/23",
+      "category": "navigation",
+      "raw_text": "A) ZSFZ E)连江VOR/DME 'LJG'117.6MHZ/CH123X 关闭, 因更新改造.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZSFZ",
+        "runway": null,
+        "navaid_id": "LJG",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "YBBB_N1273/23",
+      "category": "navigation",
+      "raw_text": "A) YPDN E)TACAN 'DAR' 110.4/41X U/S\r\nDUE FLIGHT CALIBRATION\n)\nNNNN",
+      "manual_fields": {
+        "airport": "YPDN",
+        "runway": null,
+        "navaid_id": "DAR",
+        "navaid_type": "TACAN"
+      }
+    },
+    {
+      "id": "LFBB_F0692/23",
+      "category": "navigation",
+      "raw_text": "A) LFBT E)VOR TBO 113.900MHZ CH86X U/S.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LFBT",
+        "runway": null,
+        "navaid_id": "TBO",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "ZLHW_C1042/23",
+      "category": "navigation",
+      "raw_text": "A) ZLAK E)安康富强东VOR/DME'AKD'113.8MHZ/CH85X 不提\r\n供使用, 因设备停机巡检.\r\n \n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZLAK",
+        "runway": null,
+        "navaid_id": "AKD",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "ZLHW_C1041/23",
+      "category": "navigation",
+      "raw_text": "A) ZLAK E)西安康VOR/DME'XAK' 115.6MHZ/CH103X 不提供使\r\n用, 因设备停机巡检.\r\n \n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZLAK",
+        "runway": null,
+        "navaid_id": "XAK",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "ZWUQ_C1090/23",
+      "category": "navigation",
+      "raw_text": "A) ZWAK E)阿克苏 VOR/DME 'AKS' 115.1MHZ/CH98X 不提供\r\n服务, 因维护.\r\n \n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZWAK",
+        "runway": null,
+        "navaid_id": "AKS",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "LFFF_F0690/23",
+      "category": "navigation",
+      "raw_text": "A) LFOI E)VOR/DME ABB 108.450MHZ CH 21Y U/S DUE TO MAINT : DO NOT USE, \r\nPOSSIBLE FALSE INDICATIONS.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LFOI",
+        "runway": null,
+        "navaid_id": "ABB",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "EDMM_A1788/23",
+      "category": "navigation",
+      "raw_text": "A) EDDC E)DRESDEN DVOR/DME DRN 114.35MHZ/CH90Y ON TEST. DO NOT USE, FALSE \r\nINDICATIONS POSS.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EDDC",
+        "runway": null,
+        "navaid_id": "DRN",
+        "navaid_type": "DVOR/DME"
+      }
+    },
+    {
+      "id": "YMMM_F1398/23",
+      "category": "navigation",
+      "raw_text": "A) YSWG E)ILS DME 'IWG' 111.1/48X U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "YSWG",
+        "runway": null,
+        "navaid_id": "IWG",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "KZAB_A0705/23",
+      "category": "navigation",
+      "raw_text": "A) KPHX E)/PXR/ NAV TACAN AZM U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "KPHX",
+        "runway": null,
+        "navaid_id": "PXR",
+        "navaid_type": "TACAN"
+      }
+    },
+    {
+      "id": "KZKC_A1192/23",
+      "category": "navigation",
+      "raw_text": "A) KMCI E)/MCI/ NAV TACAN AZM U/S\r\n\n)\nNNNN",
+      "manual_fields": {
+        "airport": "KMCI",
+        "runway": null,
+        "navaid_id": "AZM",
+        "navaid_type": "TACAN"
+      }
+    },
+    {
+      "id": "LPPC_A1498/23",
+      "category": "navigation",
+      "raw_text": "A) LPPT E)DME FAR/FARO CH49X U/S FOR MAINTENANCE.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LPPT",
+        "runway": null,
+        "navaid_id": "FAR",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "CZUL_H0982/23",
+      "category": "navigation",
+      "raw_text": "A) CYQB E)QUEBEC YQO DME 113.2MHZ/CH79X U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "CYQB",
+        "runway": null,
+        "navaid_id": "YQO",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "LFFF_F0676/23",
+      "category": "navigation",
+      "raw_text": "A) LFSI E)TACAN SDI 87X U/S (MAINT) : DO NOT USE, POSSIBLE FALSE \r\nINDICATIONS.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LFSI",
+        "runway": null,
+        "navaid_id": "SDI",
+        "navaid_type": "TACAN"
+      }
+    },
+    {
+      "id": "ZSHA_C2066/23",
+      "category": "navigation",
+      "raw_text": "A) ZSWX E)硕放VOR/DME SUF 114.1MHZ/CH88X 仅供测试, 不可使用，因校飞.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZSWX",
+        "runway": null,
+        "navaid_id": "SUF",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "URFV_U0489/23",
+      "category": "navigation",
+      "raw_text": "A) URFV E)RUSAKOVKA DME RS 111.5 MHZ U/S DUE TO LACK OF FLTCK.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "URFV",
+        "runway": null,
+        "navaid_id": "RS",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "RJJJ_Q0977/23",
+      "category": "navigation",
+      "raw_text": "A) RJJJ E)TEMPO MISHIMA TACAN/ZZT-U/S DUE TO TROUBLE\r\nRMK/SEE AIP SUP 054/23\n)\nNNNN",
+      "manual_fields": {
+        "airport": "RJJJ",
+        "runway": null,
+        "navaid_id": "ZZT",
+        "navaid_type": "TACAN"
+      }
+    },
+    {
+      "id": "WBFC_D0367/23",
+      "category": "navigation",
+      "raw_text": "A) WBKK E)VOR/DME VJN 113.1MHZ ON CLBR.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "WBKK",
+        "runway": null,
+        "navaid_id": "VJN",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "WBFC_D0366/23",
+      "category": "navigation",
+      "raw_text": "A) WBKS E)DVOR/DME VSN 114.0MHZ CH 87X ON CLBR.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "WBKS",
+        "runway": null,
+        "navaid_id": "VSN",
+        "navaid_type": "DVOR/DME"
+      }
+    },
+    {
+      "id": "EDMM_A1789/23",
+      "category": "navigation",
+      "raw_text": "A) EDDP E)DRESDEN DVOR/DME DRN 114.35MHZ/CH90Y ON TEST. DO NOT USE, FALSE INDICATIONS POSS.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EDDP",
+        "runway": null,
+        "navaid_id": "DRN",
+        "navaid_type": "DVOR/DME"
+      }
+    },
+    {
+      "id": "WBFC_D0365/23",
+      "category": "navigation",
+      "raw_text": "A) WBKL E)DVOR/DME VLB 116.3MHZ CH 110X ON CLBR.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "WBKL",
+        "runway": null,
+        "navaid_id": "VLB",
+        "navaid_type": "DVOR/DME"
+      }
+    },
+    {
+      "id": "LZBB_A0747/23",
+      "category": "navigation",
+      "raw_text": "A) LZKZ E)DME CRT CH 114 Y U/S.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LZKZ",
+        "runway": null,
+        "navaid_id": "CRT",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "ZGZU_C1608/23",
+      "category": "navigation",
+      "raw_text": "A) ZGCJ E)芷江VOR 'ZHJ' 117.8MHZ 不工作，因故障\r\n.\r\n \n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZGCJ",
+        "runway": null,
+        "navaid_id": "ZHJ",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "ZPKM_C1928/23",
+      "category": "navigation",
+      "raw_text": "A) ZUUU E)双流VOR/DME 'CTU' 115.7MHZ/CH104X 不提供使用.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZUUU",
+        "runway": null,
+        "navaid_id": "CTU",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "LFFF_F0673/23",
+      "category": "navigation",
+      "raw_text": "A) LFFF E)VOR/DME LGL 112.700MHZ/CH74X, VOR PART U/S DUE TO MAINT :\r\nDO NOT USE BECAUSE POSSIBLE FALSE INDICATIONS.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LFFF",
+        "runway": null,
+        "navaid_id": "LGL",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "OIIX_A1331/23",
+      "category": "navigation",
+      "raw_text": "A) OIIE E)DVOR IKA FREQ 114.300 MHZ NOT OPR DUE TO MAINT.\r\n \n)\nNNNN",
+      "manual_fields": {
+        "airport": "OIIE",
+        "runway": null,
+        "navaid_id": "IKA",
+        "navaid_type": "DVOR"
+      }
+    },
+    {
+      "id": "YMMM_F1373/23",
+      "category": "navigation",
+      "raw_text": "A) YSRI E)TACAN 'RIC' 110.7/44X U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "YSRI",
+        "runway": null,
+        "navaid_id": "RIC",
+        "navaid_type": "TACAN"
+      }
+    },
+    {
+      "id": "VVHM_A1138/23",
+      "category": "navigation",
+      "raw_text": "A) VVTS E)DVOR/DME 'TSH' 116.8MHZ/CH115X SHUTDOWN FOR MAINT.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "VVTS",
+        "runway": null,
+        "navaid_id": "TSH",
+        "navaid_type": "DVOR/DME"
+      }
+    },
+    {
+      "id": "MMFR_A3023/23",
+      "category": "navigation",
+      "raw_text": "A) MMUN E)VOR/DME CUN FREQ 113.6MHZ U/S \n)\nNNNN",
+      "manual_fields": {
+        "airport": "MMUN",
+        "runway": null,
+        "navaid_id": "CUN",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "KZOA_A1325/23",
+      "category": "navigation",
+      "raw_text": "A) KOAK E)OSI NAV VOR/DME U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "KOAK",
+        "runway": null,
+        "navaid_id": "OSI",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "SBAZ_O0323/23",
+      "category": "navigation",
+      "raw_text": "A) SBRB E)VOR/DME RCO 116.40MHZ/CH111X U/S DUE TO MAINT SER\n)\nNNNN",
+      "manual_fields": {
+        "airport": "SBRB",
+        "runway": null,
+        "navaid_id": "RCO",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "KZLC_A2051/23",
+      "category": "navigation",
+      "raw_text": "A) KBOI E)/BOI/ NAV TACAN AZM U/S\r\n\n)\nNNNN",
+      "manual_fields": {
+        "airport": "KBOI",
+        "runway": null,
+        "navaid_id": "AZM",
+        "navaid_type": "TACAN"
+      }
+    },
+    {
+      "id": "EDGG_C1264/23",
+      "category": "navigation",
+      "raw_text": "A) EDSB E)STUTTGART DVOR/DME STG 116.85MHZ/CH115Y ON MAINT. DO NOT USE, \r\nFALSE INDICATIONS POSS.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EDSB",
+        "runway": null,
+        "navaid_id": "STG",
+        "navaid_type": "DVOR/DME"
+      }
+    },
+    {
+      "id": "EDGG_A1772/23",
+      "category": "navigation",
+      "raw_text": "A) EDDS E)STUTTGART DVOR/DME STG 116.85MHZ/CH115Y ON MAINT. DO NOT USE, \r\nFALSE\r\nINDICATIONS POSS.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EDDS",
+        "runway": null,
+        "navaid_id": "STG",
+        "navaid_type": "DVOR/DME"
+      }
+    },
+    {
+      "id": "CZQX_H0967/23",
+      "category": "navigation",
+      "raw_text": "A) CYAY E)ST. ANTHONY VOR YAY 113.7MHZ U/S, AVBL 30MIN PN\n)\nNNNN",
+      "manual_fields": {
+        "airport": "CYAY",
+        "runway": null,
+        "navaid_id": "YAY",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "KZTL_A2849/23",
+      "category": "navigation",
+      "raw_text": "A) KATL E)/GSU/ (ATLANTA) DME U/S\r\n\n)\nNNNN",
+      "manual_fields": {
+        "airport": "KATL",
+        "runway": null,
+        "navaid_id": "GSU",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "LDZO_A1151/23",
+      "category": "navigation",
+      "raw_text": "A) LDPL E)VOR/DME PUL 111.25MHZ/CH49Y OUT OF SERVICE DUE TO MAINT.\r\nCHECK AVAILABILITY OF RELATED FLIGHT PROCEDURES AND ROUTES.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LDPL",
+        "runway": null,
+        "navaid_id": "PUL",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "ZHWH_C1640/23",
+      "category": "navigation",
+      "raw_text": "A) ZHCC E)新郑VOR/DME 'CGO' 114.5MHZ/CH92X 不提供使用, 因校飞.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZHCC",
+        "runway": null,
+        "navaid_id": "CGO",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "KZAB_A0314/23",
+      "category": "navigation",
+      "raw_text": "A) KELP E)ELP NAV TACAN U/S\r\n\n)\nNNNN",
+      "manual_fields": {
+        "airport": "KELP",
+        "runway": null,
+        "navaid_id": "ELP",
+        "navaid_type": "TACAN"
+      }
+    },
+    {
+      "id": "KZNY_A1037/23",
+      "category": "navigation",
+      "raw_text": "A) KPHL E)/MXE/ NAV VOR U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "KPHL",
+        "runway": null,
+        "navaid_id": "MXE",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "LECB_E1919/23",
+      "category": "navigation",
+      "raw_text": "A) LEVC E)VOR CLS 117.55MHZ NOT AVBL DUE TO MAINTENANCE. FALSE INDICATIONS \nPOSSIBLE\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LEVC",
+        "runway": null,
+        "navaid_id": "CLS",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "LGGG_A1310/23",
+      "category": "navigation",
+      "raw_text": "A) LGAV E)ATHINAI DVOR SPA 117.500MHZ/CH122X, DME PART U/S.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LGAV",
+        "runway": null,
+        "navaid_id": "SPA",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "CZUL_H1034/23",
+      "category": "navigation",
+      "raw_text": "A) CYOW E)OTTAWA YOW VOR 114.6MHZ U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "CYOW",
+        "runway": null,
+        "navaid_id": "YOW",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "LECB_E1911/23",
+      "category": "navigation",
+      "raw_text": "A) LEBL E)DVOR CLE 115.350MHZ U/S. FALSE INDICATIONS\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LEBL",
+        "runway": null,
+        "navaid_id": "CLE",
+        "navaid_type": "DVOR"
+      }
+    },
+    {
+      "id": "LECB_E1906/23",
+      "category": "navigation",
+      "raw_text": "A) LECB E)DVOR/DME MLA 112.100MHZ/CH58X U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LECB",
+        "runway": null,
+        "navaid_id": "MLA",
+        "navaid_type": "DVOR/DME"
+      }
+    },
+    {
+      "id": "LECB_E1905/23",
+      "category": "navigation",
+      "raw_text": "A) LEBL E)DME CLE CH100Y U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LEBL",
+        "runway": null,
+        "navaid_id": "CLE",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "LECB_E1898/23",
+      "category": "navigation",
+      "raw_text": "A) LERS E)VOR RES 116.850 MHZ U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LERS",
+        "runway": null,
+        "navaid_id": "RES",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "LECM_E1897/23",
+      "category": "navigation",
+      "raw_text": "A) LEMD E)VOR/DME NEA 116.750MHZ/CH114Y ON TEST. NOT USABLE. \r\nFALSE INDICATIONS\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LEMD",
+        "runway": null,
+        "navaid_id": "NEA",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "LIMM_B2163/23",
+      "category": "navigation",
+      "raw_text": "A) LIMG E)SESTRI VOR/DME 'SES' FREQ 108.60MHZ CH 23X AVAILABLE AS FLW:\n- VOR ON TEST. DO NOT USE FALSE INDICATION POSSIBLE\n- DME OPR\nREF AIP AD 2 LIMG 1-7\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LIMG",
+        "runway": null,
+        "navaid_id": "SES",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "LIMM_A2711/23",
+      "category": "navigation",
+      "raw_text": "A) LIMJ E)SESTRI VOR/DME 'SES' FREQ 108.60MHZ CH 23X AVAILABLE AS FLW:\r\n- VOR ON TEST, DO NOT USE FALSE INDICATION POSSIBLE\r\n- DME OPR\r\nREF AIP AD 2 LIMJ 1-8\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LIMJ",
+        "runway": null,
+        "navaid_id": "SES",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "EDMM_A1811/23",
+      "category": "navigation",
+      "raw_text": "A) EDDP E)SCHKEUDITZ NORD DME LND 113.50MHZ/CH82X ON MAINT. DO NOT USE, \r\nFALSE INDICATIONS POSS.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EDDP",
+        "runway": null,
+        "navaid_id": "LND",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "LECM_E1886/23",
+      "category": "navigation",
+      "raw_text": "A) LEMG E)DVOR/DME MLG 113.550MHZ/CH82Y U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LEMG",
+        "runway": null,
+        "navaid_id": "MLG",
+        "navaid_type": "DVOR/DME"
+      }
+    },
+    {
+      "id": "EGTT_B0934/23",
+      "category": "navigation",
+      "raw_text": "A) EGTT E)DME DUF/GREAT DUN FELL CH99Y U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EGTT",
+        "runway": null,
+        "navaid_id": "DUF",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "EGTT_B0932/23",
+      "category": "navigation",
+      "raw_text": "A) EGTT E)VOR/DME STU/STRUMBLE 113.10MHZ CH078X VOR PART U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EGTT",
+        "runway": null,
+        "navaid_id": "STU",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "EBBU_A1633/23",
+      "category": "navigation",
+      "raw_text": "A) EBBU E)NICKY DVOR/DME NIK FREQ 117.400MHZ/CH121X U/S DUE TO MAINT. DO \r\nNOT USE. FALSE INDICATIONS POSSIBLE\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EBBU",
+        "runway": null,
+        "navaid_id": "NIK",
+        "navaid_type": "DVOR/DME"
+      }
+    },
+    {
+      "id": "LLLL_A0448/23",
+      "category": "navigation",
+      "raw_text": "A) LLLL E)VOR BSA FREQ 114.300MHZ WITHDRAWN FOR MAINT.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LLLL",
+        "runway": null,
+        "navaid_id": "BSA",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "KZAU_A3698/23",
+      "category": "navigation",
+      "raw_text": "A) KMKE E)/BAE/ NAV VOR/DME U/S\r\n\n)\nNNNN",
+      "manual_fields": {
+        "airport": "KMKE",
+        "runway": null,
+        "navaid_id": "BAE",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "LFMM_F0711/23",
+      "category": "navigation",
+      "raw_text": "A) LFML E)VOR/DME MTG 117.3MHZ/CH120X, DME PART U/S DUE TO\r\nMAINTENANCE, DO NOT USE, POSSIBLE FALSE INDICATIONS.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LFML",
+        "runway": null,
+        "navaid_id": "MTG",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "LIRR_A2879/23",
+      "category": "navigation",
+      "raw_text": "A) LIRF E)FROSINONE DVOR/DME 'FRS' FREQ 115.60MHZ CH 103X ON TEST, DO NOT\r\nUSE DUE TO  FLTCK IN PROGRESS\r\nREF AIP AD 2 LIRF 1-10\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LIRF",
+        "runway": null,
+        "navaid_id": "FRS",
+        "navaid_type": "DVOR/DME"
+      }
+    },
+    {
+      "id": "LIRR_A2878/23",
+      "category": "navigation",
+      "raw_text": "A) LIRA E)FROSINONE DVOR/DME 'FRS' FREQ 115.60MHZ CH 103X ON TEST, DO NOT\r\nUSE DUE TO  FLTCK IN PROGRESS\r\nREF AIP AD 2 LIRA 1-11\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LIRA",
+        "runway": null,
+        "navaid_id": "FRS",
+        "navaid_type": "DVOR/DME"
+      }
+    },
+    {
+      "id": "EDMM_A1991/23",
+      "category": "navigation",
+      "raw_text": "A) EDDP E)ERFURT DVOR/DME ERF 113.85MHZ/CH85Y ON MAINT. DO NOT USE, FALSE INDICATIONS POSS.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EDDP",
+        "runway": null,
+        "navaid_id": "ERF",
+        "navaid_type": "DVOR/DME"
+      }
+    },
+    {
+      "id": "LIRR_A2877/23",
+      "category": "navigation",
+      "raw_text": "A) LIRR E)FROSINONE DVOR/DME 'FRS' FREQ 115.60MHZ CH 103X ON TEST, DO NOT\r\nUSE DUE TO  FLTCK IN PROGRESS\r\nREF AIP ENR 3.6.2-5\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LIRR",
+        "runway": null,
+        "navaid_id": "FRS",
+        "navaid_type": "DVOR/DME"
+      }
+    },
+    {
+      "id": "EDGG_A1988/23",
+      "category": "navigation",
+      "raw_text": "A) EDDF E)FRANKENSTEIN DVOR/DME FKS 117.5MHZ/CH 122X ON TEST, DO NOT USE, FALSE INDICATIONS POSS.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EDDF",
+        "runway": null,
+        "navaid_id": "FKS",
+        "navaid_type": "DVOR/DME"
+      }
+    },
+    {
+      "id": "LIRR_C0385/23",
+      "category": "navigation",
+      "raw_text": "A) LIRL E)TESTO ITALIANO:\nLATINA VOR/DME 'LAT' FREQ 111.20MHZ CH 49X NON DISPONIBILE A CAUSA\n DI\nMANUTENZIONE POSTICIPATA\nENGLISH TEXT:\nLATINA VOR/DME 'LAT' FREQ 111.20MHZ CH 49X UNSERVICEABLE DUE TO\n MAINT\nPOSTPONED\nREF AIP AD 2 LIRL 1-6\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LIRL",
+        "runway": null,
+        "navaid_id": "LAT",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "LIRR_A2875/23",
+      "category": "navigation",
+      "raw_text": "A) LIRF E)LATINA VOR/DME 'LAT' FREQ 111.20MHZ CH 49X UNSERVICEABLE DUE TO\r\nMAINT POSTPONED\r\nREF AIP AD 2 LIRF 1-12\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LIRF",
+        "runway": null,
+        "navaid_id": "LAT",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "LIRR_A2874/23",
+      "category": "navigation",
+      "raw_text": "A) LIRA E)LATINA VOR/DME 'LAT' FREQ 111.20MHZ CH 49X UNSERVICEABLE DUE TO\r\nMAINT POSTPONED\r\nREF AIP AD 2 LIRA 1-12\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LIRA",
+        "runway": null,
+        "navaid_id": "LAT",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "LIRR_A2873/23",
+      "category": "navigation",
+      "raw_text": "A) LIRR E)LATINA VOR/DME 'LAT' FREQ 111.20MHZ CH 49X UNSERVICEABLE DUE TO\r\nMAINT POSTPONED\r\nREF AIP ENR 3.4.2-4\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LIRR",
+        "runway": null,
+        "navaid_id": "LAT",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "EDMM_A1986/23",
+      "category": "navigation",
+      "raw_text": "A) EDDC E)LEIPZIG DVOR/DME LEG 115.85MHZ/CH105Y ON MAINT. DO NOT USE, FALSE\r\n \r\nINDICATIONS POSS.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EDDC",
+        "runway": null,
+        "navaid_id": "LEG",
+        "navaid_type": "DVOR/DME"
+      }
+    },
+    {
+      "id": "LECB_E2040/23",
+      "category": "navigation",
+      "raw_text": "A) LEPA E)DME POS CH111X U/S. NOT USABLE. FALSE INDICATIONS\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LEPA",
+        "runway": null,
+        "navaid_id": "POS",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "CZQX_H1090/23",
+      "category": "navigation",
+      "raw_text": "A) CYYR E)GOOSE DME YYR 117.3MHZ/CH120X U/S \n)\nNNNN",
+      "manual_fields": {
+        "airport": "CYYR",
+        "runway": null,
+        "navaid_id": "YYR",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "EGTT_B0975/23",
+      "category": "navigation",
+      "raw_text": "A) EGTT E)VOR/DME POL/POLE HILL 112.10MHZ CH058X BOTH PARTS U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EGTT",
+        "runway": null,
+        "navaid_id": "POL",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "EBBU_A1756/23",
+      "category": "navigation",
+      "raw_text": "A) EBBU E)OLNO DVOR/DME LNO FREQ 112.800MHZ/CH75X U/S DUE TO MAINT. DO NOT USE. FALSE INDICATIONS POSSIBLE\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EBBU",
+        "runway": null,
+        "navaid_id": "LNO",
+        "navaid_type": "DVOR/DME"
+      }
+    },
+    {
+      "id": "EBBU_A1755/23",
+      "category": "navigation",
+      "raw_text": "A) EBBU E)DIEKIRCH DVOR DIK FREQ 114.400MHZ U/S DUE TO WIP\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EBBU",
+        "runway": null,
+        "navaid_id": "DIK",
+        "navaid_type": "DVOR"
+      }
+    },
+    {
+      "id": "LECM_E2018/23",
+      "category": "navigation",
+      "raw_text": "A) LEVT E)DME VRA CH113X U/S FALSE INDICATIONS\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LEVT",
+        "runway": null,
+        "navaid_id": "VRA",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "EDWW_A1972/23",
+      "category": "navigation",
+      "raw_text": "A) EDDV E)BRUENKENDORF DVOR/DME BKD 117.70MHZ/CH124X ON MAINT. DO NOT USE, \r\nFALSE INDICATIONS POSS.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EDDV",
+        "runway": null,
+        "navaid_id": "BKD",
+        "navaid_type": "DVOR/DME"
+      }
+    },
+    {
+      "id": "ZHWH_C1752/23",
+      "category": "navigation",
+      "raw_text": "A) ZHHH E)黄陂VOR/DME 'DHP '113.75MHZ/CH84Y 不提供使用，因校飞.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZHHH",
+        "runway": null,
+        "navaid_id": "DHP",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "ZHWH_C1751/23",
+      "category": "navigation",
+      "raw_text": "A) ZHHH E)蔡甸VOR/DME 'DCD ' 114.25MHZ/CH89Y 不提供使用，因校飞.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZHHH",
+        "runway": null,
+        "navaid_id": "DCD",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "ZSHA_C2351/23",
+      "category": "navigation",
+      "raw_text": "A) ZSWX E)无锡 VOR/DME 'VMB' 113.9MHZ/CH86X 仅供测试, 不可使用, 因校飞.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZSWX",
+        "runway": null,
+        "navaid_id": "VMB",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "UNNT_U0511/23",
+      "category": "navigation",
+      "raw_text": "A) UNNT E)KARGASOK DME TJ 114.200 MHZ (NOTAM U0500/22) U/S DUE TO MAINT.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "UNNT",
+        "runway": null,
+        "navaid_id": "TJ",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "UNNT_U0510/23",
+      "category": "navigation",
+      "raw_text": "A) UNNT E)KEDROVY DME KE 112.700MHZ (NOTAM U0501/22) U/S DUE TO MAINT.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "UNNT",
+        "runway": null,
+        "navaid_id": "KE",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "UNNT_U0509/23",
+      "category": "navigation",
+      "raw_text": "A) UNNT E)KOLPASHEVO VORDME KLP 112.500 U/S DUE TO MAINT.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "UNNT",
+        "runway": null,
+        "navaid_id": "KLP",
+        "navaid_type": "VORDME"
+      }
+    },
+    {
+      "id": "ZMUB_A0270/23",
+      "category": "navigation",
+      "raw_text": "A) ZMUB E)BULGAN DME BUL 115.9MHZ/CH106X U/S.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZMUB",
+        "runway": null,
+        "navaid_id": "BUL",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "KZLA_A0732/23",
+      "category": "navigation",
+      "raw_text": "A) KONT E)HDF NAV VOR U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "KONT",
+        "runway": null,
+        "navaid_id": "HDF",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "ZLHW_C1098/23",
+      "category": "navigation",
+      "raw_text": "A) ZLAK E)安康富强东VOR/DME 'AKD' 113.8MHZ/CH85X 仅供\r\n校飞机组使用, 因飞行校验.\r\n \n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZLAK",
+        "runway": null,
+        "navaid_id": "AKD",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "YBBB_N1352/23",
+      "category": "navigation",
+      "raw_text": "A) YPDN E)VOR 'DN' 112.6 PILOT MNT\n)\nNNNN",
+      "manual_fields": {
+        "airport": "YPDN",
+        "runway": null,
+        "navaid_id": "DN",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "KZAU_A1034/23",
+      "category": "navigation",
+      "raw_text": "A) KPIA E)/PIA/ NAV TACAN U/S\r\n\n)\nNNNN",
+      "manual_fields": {
+        "airport": "KPIA",
+        "runway": null,
+        "navaid_id": "PIA",
+        "navaid_type": "TACAN"
+      }
+    },
+    {
+      "id": "OEJD_A0835/23",
+      "category": "navigation",
+      "raw_text": "A) OEMA E)DVOR PMA 114.1 MHZ CH 88X U/S.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "OEMA",
+        "runway": null,
+        "navaid_id": "PMA",
+        "navaid_type": "DVOR"
+      }
+    },
+    {
+      "id": "OEJD_A0830/23",
+      "category": "navigation",
+      "raw_text": "A) OEMA E)DVOR PMA 114.1 MHZ U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "OEMA",
+        "runway": null,
+        "navaid_id": "PMA",
+        "navaid_type": "DVOR"
+      }
+    },
+    {
+      "id": "WMFC_A1396/23",
+      "category": "navigation",
+      "raw_text": "A) WMKM E)DVOR/DME VMK FREQ 117.4MHZ CH121X U/S.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "WMKM",
+        "runway": null,
+        "navaid_id": "VMK",
+        "navaid_type": "DVOR/DME"
+      }
+    },
+    {
+      "id": "LFBB_F0717/23",
+      "category": "navigation",
+      "raw_text": "A) LFBT E)VOR PART 113.900MHZ OF VORDME TBO U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LFBT",
+        "runway": null,
+        "navaid_id": "TBO",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "LFFF_F0716/23",
+      "category": "navigation",
+      "raw_text": "A) LFOE E)VORTAC EVX, VOR PART 112.400MHZU/S DUE TO MAINT :\r\nDO NOT USE, POSSIBLE FALSE INDICATIONS\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LFOE",
+        "runway": null,
+        "navaid_id": "EVX",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "WBFC_D0381/23",
+      "category": "navigation",
+      "raw_text": "A) WBGG E)DVOR/DME 'VKG' FREQ 114.5MHZ CH92X ON CLBR\n)\nNNNN",
+      "manual_fields": {
+        "airport": "WBGG",
+        "runway": null,
+        "navaid_id": "VKG",
+        "navaid_type": "DVOR/DME"
+      }
+    },
+    {
+      "id": "WBFC_D0380/23",
+      "category": "navigation",
+      "raw_text": "A) WBGJ E)DVOR/DME 'VLG' FREQ 113.4MHZ CH81X ON CLBR\n)\nNNNN",
+      "manual_fields": {
+        "airport": "WBGJ",
+        "runway": null,
+        "navaid_id": "VLG",
+        "navaid_type": "DVOR/DME"
+      }
+    },
+    {
+      "id": "ZSHA_C2440/23",
+      "category": "navigation",
+      "raw_text": "A) ZSWX E)无锡VOR/DME 'VMB' 113.9MHZ/CH86X 仅供测试, 不提供使用, 因校飞.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZSWX",
+        "runway": null,
+        "navaid_id": "VMB",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "KZOA_A0615/23",
+      "category": "navigation",
+      "raw_text": "A) KSMF E)/ILA/ VOR U/S\r\n\n)\nNNNN",
+      "manual_fields": {
+        "airport": "KSMF",
+        "runway": null,
+        "navaid_id": "ILA",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "MMFR_A3320/23",
+      "category": "navigation",
+      "raw_text": "A) MMFR E)VOR/DME APN FREQ 114.80MHZ U/S \n)\nNNNN",
+      "manual_fields": {
+        "airport": "MMFR",
+        "runway": null,
+        "navaid_id": "APN",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "LGGG_A1415/23",
+      "category": "navigation",
+      "raw_text": "A) LGAV E)ATHINAI DVOR/SPA 117.500MHZ/CH122X, DME PART ON TEST DO NOT USE.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LGAV",
+        "runway": null,
+        "navaid_id": "SPA",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "SKED_A0688/23",
+      "category": "navigation",
+      "raw_text": "A) SKED E)VOR CUC FREQ 103.30 MHZ U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "SKED",
+        "runway": null,
+        "navaid_id": "CUC",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "ZLHW_C1097/23",
+      "category": "navigation",
+      "raw_text": "A) ZLAK E)西安康VOR/DME 'XAK'115.6MHZ/CH103X 仅供校飞\r\n机组使用, 因飞行校验.\r\n \n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZLAK",
+        "runway": null,
+        "navaid_id": "XAK",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "LFEE_F0713/23",
+      "category": "navigation",
+      "raw_text": "A) LFSX E)TACAN LXI 108.200MHZ/CH19X U/S : DO NOT USE, POSSIBLE FALSE \r\nINDICATIONS.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LFSX",
+        "runway": null,
+        "navaid_id": "LXI",
+        "navaid_type": "TACAN"
+      }
+    },
+    {
+      "id": "LECM_E2075/23",
+      "category": "navigation",
+      "raw_text": "A) LECM E)VOR HIJ 114.700MHZ U/S. FALSE INDICATIONS\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LECM",
+        "runway": null,
+        "navaid_id": "HIJ",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "EFIN_B0816/23",
+      "category": "navigation",
+      "raw_text": "A) EFIN E)DME JO 109.500MHZ U/S DUE TO MAINT\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EFIN",
+        "runway": null,
+        "navaid_id": "JO",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "GMMM_E2069/23",
+      "category": "navigation",
+      "raw_text": "A) GEML E)DME MLL CH121X U/S DUE TO MAINTENANCE\n)\nNNNN",
+      "manual_fields": {
+        "airport": "GEML",
+        "runway": null,
+        "navaid_id": "MLL",
+        "navaid_type": "DME"
+      }
+    },
+    {
+      "id": "LFFF_F0712/23",
+      "category": "navigation",
+      "raw_text": "A) LFFF E)VOR NEV 113.400MHZ U/S DUE TO MAINTENANCE : DO NOT USE, POSSIBLE FALSE INDICATIONS.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LFFF",
+        "runway": null,
+        "navaid_id": "NEV",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "EBBU_A1772/23",
+      "category": "navigation",
+      "raw_text": "A) EBLG E)LIEGE DVOR/DME LGE FREQ 115.450MHZ U/S DUE TO MAINT\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EBLG",
+        "runway": null,
+        "navaid_id": "LGE",
+        "navaid_type": "DVOR/DME"
+      }
+    },
+    {
+      "id": "WMFC_A1373/23",
+      "category": "navigation",
+      "raw_text": "A) WMKM E)DVOR/DME VMK FREQ 117.4MHZ/CH121X ON CLBR\n)\nNNNN",
+      "manual_fields": {
+        "airport": "WMKM",
+        "runway": null,
+        "navaid_id": "VMK",
+        "navaid_type": "DVOR/DME"
+      }
+    },
+    {
+      "id": "ZWUQ_C1172/23",
+      "category": "navigation",
+      "raw_text": "A) ZWAL E)阿拉尔VOR/DME 'LUA' 116.1MHZ/CH108X 不提供\r\n使用, 因校飞.\r\n \n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZWAL",
+        "runway": null,
+        "navaid_id": "LUA",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "KZAU_A1002/23",
+      "category": "navigation",
+      "raw_text": "A) KPIA E)PIA NAV VOR U/S\n\n)\nNNNN",
+      "manual_fields": {
+        "airport": "KPIA",
+        "runway": null,
+        "navaid_id": "PIA",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "OIIX_A1442/23",
+      "category": "navigation",
+      "raw_text": "A) OIKK E)DVOR KER FREQ 112.000 MHZ U/S AND SUBSEQUENTLY REQUIRED FLTCK. \n)\nNNNN",
+      "manual_fields": {
+        "airport": "OIKK",
+        "runway": null,
+        "navaid_id": "KER",
+        "navaid_type": "DVOR"
+      }
+    },
+    {
+      "id": "KZME_A1375/23",
+      "category": "navigation",
+      "raw_text": "A) KBNA E)/BNA/ NAV TACAN U/S\r\n\n)\nNNNN",
+      "manual_fields": {
+        "airport": "KBNA",
+        "runway": null,
+        "navaid_id": "BNA",
+        "navaid_type": "TACAN"
+      }
+    },
+    {
+      "id": "SBBS_J0331/23",
+      "category": "navigation",
+      "raw_text": "A) SBBS E)VOR/DME (DVOR) CNF FREQ 114.40MHZ/CH91X U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "SBBS",
+        "runway": null,
+        "navaid_id": "CNF",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "ESAA_A0444/23",
+      "category": "navigation",
+      "raw_text": "A) ESAA E)VOR VSN/VASSEN 115.25MHZ U/S DUE MAINT\n)\nNNNN",
+      "manual_fields": {
+        "airport": "ESAA",
+        "runway": null,
+        "navaid_id": "VSN",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "CZUL_H1046/23",
+      "category": "navigation",
+      "raw_text": "A) CYZV E)SEPT-ILES VOR YZV 114.5MHZ U/S\n)\nNNNN",
+      "manual_fields": {
+        "airport": "CYZV",
+        "runway": null,
+        "navaid_id": "YZV",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "VOMF_A1054/23",
+      "category": "navigation",
+      "raw_text": "A) VOTV E)DVOR 'TVM' FREQ 115.100MHZ ON TEST DUE TO MAINT.DO NOT USE.FALSE INDICATION POSS\n)\nNNNN",
+      "manual_fields": {
+        "airport": "VOTV",
+        "runway": null,
+        "navaid_id": "TVM",
+        "navaid_type": "DVOR"
+      }
+    },
+    {
+      "id": "MMFR_A3223/23",
+      "category": "navigation",
+      "raw_text": "A) MMIT E)VOR/IZT FREQ 112.2MHZ U/S \n)\nNNNN",
+      "manual_fields": {
+        "airport": "MMIT",
+        "runway": null,
+        "navaid_id": "IZT",
+        "navaid_type": "VOR"
+      }
+    },
+    {
+      "id": "ZBPE_C1546/23",
+      "category": "navigation",
+      "raw_text": "A) ZBTJ E)天津VOR/DME 'TAJ' 112.1MHZ/CH58X 仅供测试, 不可使用, 因校飞.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZBTJ",
+        "runway": null,
+        "navaid_id": "TAJ",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "ZJSA_C1709/23",
+      "category": "navigation",
+      "raw_text": "A) ZJQH E)博鳌 VOR/DME 'DBA'115.4MHZ/CH101X 不提供使\r\n用, 因校飞.\r\n \n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZJQH",
+        "runway": null,
+        "navaid_id": "DBA",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "ZYSH_C0635/23",
+      "category": "navigation",
+      "raw_text": "A) ZYJM E)佳木斯 VOR/DME 'JMU'113.5MHZ/CH82X 不提供使\r\n用，因定检。\r\n \n)\nNNNN",
+      "manual_fields": {
+        "airport": "ZYJM",
+        "runway": null,
+        "navaid_id": "JMU",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "EFIN_B0794/23",
+      "category": "navigation",
+      "raw_text": "A) EFOU E)DVOR/DME OUK 113.300MHZ U/S, DUE TO MAINT, DO NOT USE. \r\nFALSE INDICATIONS POSSIBLE\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EFOU",
+        "runway": null,
+        "navaid_id": "OUK",
+        "navaid_type": "DVOR/DME"
+      }
+    },
+    {
+      "id": "EGTT_U2732/23",
+      "category": "navigation",
+      "raw_text": "A) EGXC E)TACAN CGY/CONINGSBY FREQ 111.100MHZ CH 48X U/S DUE MAINT\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EGXC",
+        "runway": null,
+        "navaid_id": "CGY",
+        "navaid_type": "TACAN"
+      }
+    },
+    {
+      "id": "EDGG_A1902/23",
+      "category": "navigation",
+      "raw_text": "A) EDDF E)CHARLIE VOR/DME CHA 115.35MHZ/CH100Y ON MAINT. DO NOT USE, FALSE \r\nINDICATIONS POSS.\n)\nNNNN",
+      "manual_fields": {
+        "airport": "EDDF",
+        "runway": null,
+        "navaid_id": "CHA",
+        "navaid_type": "VOR/DME"
+      }
+    },
+    {
+      "id": "LECM_F0181/23",
+      "category": "navigation",
+      "raw_text": "A) LXGB E)TACAN GBR CH83X ON TEST. NOT USABLE FOR NAVIGATION\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LXGB",
+        "runway": null,
+        "navaid_id": "GBR",
+        "navaid_type": "TACAN"
+      }
+    },
+    {
+      "id": "LECM_E1963/23",
+      "category": "navigation",
+      "raw_text": "A) LEMD E)DVOR CNR 117.300MHZ ON TEST.\r\nNOT USABLE DUE TO POSSIBLE FALSE SIGNAL INDICATIONS\n)\nNNNN",
+      "manual_fields": {
+        "airport": "LEMD",
+        "runway": null,
+        "navaid_id": "CNR",
+        "navaid_type": "DVOR"
+      }
+    }
+  ]
+}

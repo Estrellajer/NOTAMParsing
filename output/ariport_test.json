@@ -1,0 +1,155 @@
+{
+    "metadata": {
+      "created_at": "2025-07-27T20:51:38.698971",
+      "source_file": "机场.xlsx",
+      "category": "airport",
+      "total_records": 1015,
+      "preprocessing_enabled": true,
+      "binary_columns": [
+        "ppr",
+        "fuel",
+        "aip",
+        "industrialaction",
+        "powersupply",
+        "Diversion_Restriction"
+      ]
+    },
+    "records": [
+      {
+        "id": "ZYSH_C0381/24",
+        "category": "airport",
+        "raw_text": "A) ZYTX E)本场不接收备降航班.\n)\nNNNN",
+        "manual_fields": {
+          "airport": "ZYTX",
+          "restriction_Type": "ltd",
+          "flight_type": "international,domestic,regional",
+          "affect_region": null,
+          "Diversion_Restriction": "1",
+          "aip": "0",
+          "ppr": "0",
+          "fuel": "0",
+          "industrialaction": "0",
+          "powersupply": "0"
+        }
+      },
+      {
+        "id": "ZWUQ_C0584/24",
+        "category": "airport",
+        "raw_text": "A) ZWZS E)机场关闭, 因施工.\n \n)\nNNNN",
+        "manual_fields": {
+          "airport": "ZWZS",
+          "restriction_Type": "ltd",
+          "flight_type": "international,domestic,regional",
+          "affect_region": "TAKEOFFS,LANDINGS",
+          "Diversion_Restriction": "0",
+          "aip": "0",
+          "ppr": "0",
+          "fuel": "0",
+          "industrialaction": "0",
+          "powersupply": "0"
+        }
+      },
+      {
+        "id": "ZWUQ_C0598/24",
+        "category": "airport",
+        "raw_text": "A) ZWSH E)喀什机场禁止起降.\n)\nNNNN",
+        "manual_fields": {
+          "airport": "ZWSH",
+          "restriction_Type": "ltd",
+          "flight_type": "international,domestic,regional",
+          "affect_region": "TAKEOFFS,LANDINGS",
+          "Diversion_Restriction": "0",
+          "aip": "0",
+          "ppr": "0",
+          "fuel": "0",
+          "industrialaction": "0",
+          "powersupply": "0"
+        }
+      },
+      {
+        "id": "ZPKM_C0863/24",
+        "category": "airport",
+        "raw_text": "A) ZUUU E)本场不接受航班备降\n)\nNNNN",
+        "manual_fields": {
+          "airport": "ZUUU",
+          "restriction_Type": "ltd",
+          "flight_type": "international,domestic,regional",
+          "affect_region": null,
+          "Diversion_Restriction": "1",
+          "aip": "0",
+          "ppr": "0",
+          "fuel": "0",
+          "industrialaction": "0",
+          "powersupply": "0"
+        }
+      },
+      {
+        "id": "ZPKM_C0689/24",
+        "category": "airport",
+        "raw_text": "A) ZUUU E)本场不接受航班备降.\n)\nNNNN",
+        "manual_fields": {
+          "airport": "ZUUU",
+          "restriction_Type": "ltd",
+          "flight_type": "international,domestic,regional",
+          "affect_region": null,
+          "Diversion_Restriction": "1",
+          "aip": "0",
+          "ppr": "0",
+          "fuel": "0",
+          "industrialaction": "0",
+          "powersupply": "0"
+        }
+      },
+      {
+        "id": "ZGZU_K0824/24",
+        "category": "airport",
+        "raw_text": "A) ZULB E)电源车、清水车、污水车不\n提供使用, 因故障.\n \n)\nNNNN",
+        "manual_fields": {
+          "airport": "ZULB",
+          "restriction_Type": "ltd",
+          "flight_type": "international,domestic,regional",
+          "affect_region": "TAKEOFFS,LANDINGS",
+          "Diversion_Restriction": "0",
+          "aip": "0",
+          "ppr": "0",
+          "fuel": "0",
+          "industrialaction": "0",
+          "powersupply": "0"
+        }
+      },
+      {
+        "id": "ZPKM_C0911/24",
+        "category": "airport",
+        "raw_text": "A) ZUBZ E)气源车不提供使用, 因故障.\n \n)\nNNNN",
+        "manual_fields": {
+          "airport": "ZUBZ",
+          "restriction_Type": "ltd",
+          "flight_type": "international,domestic,regional",
+          "affect_region": "TAKEOFFS,LANDINGS",
+          "Diversion_Restriction": "0",
+          "aip": "0",
+          "ppr": "0",
+          "fuel": "0",
+          "industrialaction": "0",
+          "powersupply": "0"
+        }
+      },
+      {
+        "id": "ZPKM_K0790/24",
+        "category": "airport",
+        "raw_text": "A) ZPPP E)本场接收航空器有以下限制, \n紧急情况除外:\n1. 针对国际及港、澳、台地区航空公司, 不接收航空器降落.\n2. 针对国内航空公司, 只接收机组与航空器同时具备RNP-AR 或RNP-APCH 能力的航空器.\n)\nNNNN",
+        "manual_fields": {
+          "airport": "ZPPP",
+          "restriction_Type": "ltd",
+          "flight_type": "international,domestic,regional",
+          "affect_region": "LANDINGS",
+          "Diversion_Restriction": "0",
+          "aip": "0",
+          "ppr": "0",
+          "fuel": "0",
+          "industrialaction": "0",
+          "powersupply": "0"
+        }
+      }
+    ]
+}

@@ -1,0 +1,281 @@
+{
+    "metadata": {
+      "created_at": "2025-07-20T14:37:52.411611",
+      "source_file": "灯.xls",
+      "category": "light",
+      "total_records": 1450,
+      "preprocessing_enabled": true
+    },
+    "records": [
+      {
+        "id": "KZOA_A0001/23",
+        "category": "light",
+        "raw_text": "A) KSMF E)SMF RWY 35L ALS U/S\r\n\n)\nNNNN",
+        "manual_fields": {
+          "airport": "KSMF",
+          "runway": "35L",
+          "lightcategory": "ALS",
+          "ilscategory": null,
+          "unavailable/downgrade": "unavailable",
+          "als": null,
+          "distance": null,
+          "percentage": null
+        }
+      },
+      {
+        "id": "WMFC_A0022/23",
+        "category": "light",
+        "raw_text": "A) WMKC E)APCH LGT RWY10 CIRCUIT 2 U/S\n)\nNNNN",
+        "manual_fields": {
+          "airport": "WMKC",
+          "runway": "10",
+          "lightcategory": "ALS",
+          "ilscategory": null,
+          "unavailable/downgrade": "unavailable",
+          "als": null,
+          "distance": null,
+          "percentage": null
+        }
+      },
+      {
+        "id": "KZOA_A0017/23",
+        "category": "light",
+        "raw_text": "A) KSFO E)SFO RWY 28L ALS U/S\r\n\n)\nNNNN",
+        "manual_fields": {
+          "airport": "KSFO",
+          "runway": "28L",
+          "lightcategory": "ALS",
+          "ilscategory": null,
+          "unavailable/downgrade": "unavailable",
+          "als": null,
+          "distance": null,
+          "percentage": null
+        }
+      },
+      {
+        "id": "KZLC_A0169/23",
+        "category": "light",
+        "raw_text": "A) KSLC E)SLC RWY 34L ALS U/S\n)\nNNNN",
+        "manual_fields": {
+          "airport": "KSLC",
+          "runway": "34L",
+          "lightcategory": "ALS",
+          "ilscategory": null,
+          "unavailable/downgrade": "unavailable",
+          "als": null,
+          "distance": null,
+          "percentage": null
+        }
+      },
+      {
+        "id": "KZLC_A0170/23",
+        "category": "light",
+        "raw_text": "A) KSLC E)SLC RWY 35 ALS U/S\n)\nNNNN",
+        "manual_fields": {
+          "airport": "KSLC",
+          "runway": "35",
+          "lightcategory": "ALS",
+          "ilscategory": null,
+          "unavailable/downgrade": "unavailable",
+          "als": null,
+          "distance": null,
+          "percentage": null
+        }
+      },
+      {
+        "id": "KZSE_A0008/23",
+        "category": "light",
+        "raw_text": "A) KSEA E)SEA RWY 34R ALS U/S\n)\nNNNN",
+        "manual_fields": {
+          "airport": "KSEA",
+          "runway": "34R",
+          "lightcategory": "ALS",
+          "ilscategory": null,
+          "unavailable/downgrade": "unavailable",
+          "als": null,
+          "distance": null,
+          "percentage": null
+        }
+      },
+      {
+        "id": "KZTL_A0020/23",
+        "category": "light",
+        "raw_text": "A) KCLT E)CLT RWY 36L ALS U/S\r\n\n)\nNNNN",
+        "manual_fields": {
+          "airport": "KCLT",
+          "runway": "36L",
+          "lightcategory": "ALS",
+          "ilscategory": null,
+          "unavailable/downgrade": "unavailable",
+          "als": null,
+          "distance": null,
+          "percentage": null
+        }
+      },
+      {
+        "id": "LECM_A0019/23",
+        "category": "light",
+        "raw_text": "A) LEVT E)RWY04 APCH LIGHTING SYSTEM DOWNGRADED TO 80 PER CENT \n)\nNNNN",
+        "manual_fields": {
+          "airport": "LEVT",
+          "runway": "04",
+          "lightcategory": "ALS",
+          "ilscategory": null,
+          "unavailable/downgrade": "downgrade",
+          "als": null,
+          "distance": null,
+          "percentage": "80 %"
+        }
+      },
+      {
+        "id": "KZID_A0001/23",
+        "category": "light",
+        "raw_text": "A) KCVG E)CVG RWY 36R ALS U/S\r\n\n)\nNNNN",
+        "manual_fields": {
+          "airport": "KCVG",
+          "runway": "36R",
+          "lightcategory": "ALS",
+          "ilscategory": null,
+          "unavailable/downgrade": "unavailable",
+          "als": null,
+          "distance": null,
+          "percentage": null
+        }
+      },
+      {
+        "id": "KZTL_A0012/23",
+        "category": "light",
+        "raw_text": "A) KGSP E)GSP RWY 04 ALS U/S\r\n\n)\nNNNN",
+        "manual_fields": {
+          "airport": "KGSP",
+          "runway": "04",
+          "lightcategory": "ALS",
+          "ilscategory": null,
+          "unavailable/downgrade": "unavailable",
+          "als": null,
+          "distance": null,
+          "percentage": null
+        }
+      },
+      {
+        "id": "KZAU_A0056/23",
+        "category": "light",
+        "raw_text": "A) KGRR E)GRR RWY 35 ALS U/S\r\n\n)\nNNNN",
+        "manual_fields": {
+          "airport": "KGRR",
+          "runway": "35",
+          "lightcategory": "ALS",
+          "ilscategory": null,
+          "unavailable/downgrade": "unavailable",
+          "als": null,
+          "distance": null,
+          "percentage": null
+        }
+      },
+      {
+        "id": "KZNY_A0041/23",
+        "category": "light",
+        "raw_text": "A) KPHL E)PHL RWY 09R ALS U/S\n)\nNNNN",
+        "manual_fields": {
+          "airport": "KPHL",
+          "runway": "09R",
+          "lightcategory": "ALS",
+          "ilscategory": null,
+          "unavailable/downgrade": "unavailable",
+          "als": null,
+          "distance": null,
+          "percentage": null
+        }
+      },
+      {
+        "id": "KZID_A0064/23",
+        "category": "light",
+        "raw_text": "A) KIND E)IND RWY 14 ALS U/S\r\n\n)\nNNNN",
+        "manual_fields": {
+          "airport": "KIND",
+          "runway": "14",
+          "lightcategory": "ALS",
+          "ilscategory": null,
+          "unavailable/downgrade": "unavailable",
+          "als": null,
+          "distance": null,
+          "percentage": null
+        }
+      },
+      {
+        "id": "KZID_A0065/23",
+        "category": "light",
+        "raw_text": "A) KIND E)IND RWY 32 ALS U/S\r\n\n)\nNNNN",
+        "manual_fields": {
+          "airport": "KIND",
+          "runway": "32",
+          "lightcategory": "ALS",
+          "ilscategory": null,
+          "unavailable/downgrade": "unavailable",
+          "als": null,
+          "distance": null,
+          "percentage": null
+        }
+      },
+      {
+        "id": "KZDC_A0022/23",
+        "category": "light",
+        "raw_text": "A) KIAD E)IAD RWY 19R ALS U/S\n)\nNNNN",
+        "manual_fields": {
+          "airport": "KIAD",
+          "runway": "19R",
+          "lightcategory": "ALS",
+          "ilscategory": null,
+          "unavailable/downgrade": "unavailable",
+          "als": null,
+          "distance": null,
+          "percentage": null
+        }
+      },
+      {
+        "id": "KZDV_A0186/23",
+        "category": "light",
+        "raw_text": "A) KDEN E)DEN RWY 35L ALS U/S\r\n\n)\nNNNN",
+        "manual_fields": {
+          "airport": "KDEN",
+          "runway": "35L",
+          "lightcategory": "ALS",
+          "ilscategory": null,
+          "unavailable/downgrade": "unavailable",
+          "als": null,
+          "distance": null,
+          "percentage": null
+        }
+      },
+      {
+        "id": "KZLA_A0002/23",
+        "category": "light",
+        "raw_text": "A) KSGU E)SGU RWY 19 ALS U/S\r\n\n)\nNNNN",
+        "manual_fields": {
+          "airport": "KSGU",
+          "runway": "19",
+          "lightcategory": "ALS",
+          "ilscategory": null,
+          "unavailable/downgrade": "unavailable",
+          "als": null,
+          "distance": null,
+          "percentage": null
+        }
+      },
+      {
+        "id": "KZTL_A0036/23",
+        "category": "light",
+        "raw_text": "A) KCLT E)CLT RWY 18C ALS U/S\r\n\n)\nNNNN",
+        "manual_fields": {
+          "airport": "KCLT",
+          "runway": "18C",
+          "lightcategory": "ALS",
+          "ilscategory": null,
+          "unavailable/downgrade": "unavailable",
+          "als": null,
+          "distance": null,
+          "percentage": null
+        }
+      }
+    ]
+}
