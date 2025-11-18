@@ -1,6 +1,40 @@
-# NOTAM Parsing System
+<h2 align="center">
+    【ADVEI】<a href="https://github.com/Estrellajer/Knots">Knots: A Large-Scale Multi-Agent Enhanced Expert-Annotated Dataset and LLM Prompt Optimization for NOTAM Semantic Parsing</a> <br>
+</h2>
+<h5 align="center"> Code for the Knots Dataset introduced in the Advanced Engineering Informatics paper 'Knots: A Knowledge-Guided Self-Evolving Optimization Framework with LLMs for NOTAM Interpretation'.
+<h5 align="center"> If you like our project, please give us a star ⭐ on GitHub for the latest updates. </h5>
 
-Official Repository for Our Paper
+<h5 align="center">
+[![arXiv](https://img.shields.io/badge/Arxiv-Paper-b31b1b.svg?logo=arXiv)](https://arxiv.org/abs/2511.12630) <br>
+[![License](https://img.shields.io/badge/License-Apache%202.0-yellow)](https://github.com/Estrellajer/Knots/blob/main/LICENSE) 
+[![GitHub issues](https://img.shields.io/github/issues/Estrellajer/Knots?color=critical&label=Issues)](https://github.com/Estrellajer/Knots/issues?q=is%3Aopen+is%3Aissue)
+
+</h5>
+
+<p align="center">
+    <img src="images/dataset.png" alt="Category and subcategory distribution of Q-codes within the NOTAM dataset" width="900">
+</p>
+<p align="center" style="font-size: 14px; font-style: italic;">
+    Category and subcategory distribution of Q-codes within the NOTAM dataset
+</p>
+
+
+## 🙏 Acknowledgment
+
+Great thanks to the Beijing Natural Science Foundation for funding the Qiyuan Research Program, and to the Aviation Data Communication Corporation for providing data, as well as to all the teachers and classmates who have offered their help.
+
+## 📝 Citation
+
+If you find this paper useful, please consider staring 🌟 this repo and citing 📑 our paper:
+
+```bibtex
+@article{liu2025notam,
+  title={Knots: A Large-Scale Multi-Agent Enhanced Expert-Annotated Dataset and LLM Prompt Optimization for NOTAM Semantic Parsing},
+  author={Liu, Maoqi and Fang, Quan and Yang, Yang and Zhao, Can and Cai, Kaiquan},
+  journal={arXiv preprint arXiv:2511.12630},
+  year={2025}
+}
+```
 
 ## Project Structure
 
